@@ -60,6 +60,15 @@ function initScrollSpy() {
   });
 
   sections.forEach(sec => observer.observe(sec));
+
+  // Ensure last section (#contact) activates when scrolled to the bottom
+  window.addEventListener('scroll', () => {
+    if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 40) {
+      dockBtns.forEach(btn => {
+        btn.classList.toggle('active', btn.getAttribute('href') === '#contact');
+      });
+    }
+  }, { passive: true });
 }
 
 // ── COLLAPSIBLE EXPERIENCE DROPDOWNS ──
