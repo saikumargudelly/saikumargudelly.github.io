@@ -45,13 +45,24 @@ function initScrollSpy() {
   const sections = document.querySelectorAll('header[id], section[id]');
   const dockBtns = document.querySelectorAll('.bottom-dock .dock-btn[href^="#"]');
 
+  function setActiveDock(id) {
+    dockBtns.forEach(btn => {
+      btn.classList.toggle('active', btn.getAttribute('href') === `#${id}`);
+    });
+  }
+
+  function isAtBottom() {
+    return window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 40;
+  }
+
   const observer = new IntersectionObserver((entries) => {
+    if (isAtBottom()) {
+      setActiveDock('contact');
+      return;
+    }
     entries.forEach(entry => {
       if (entry.isIntersecting) {
-        const id = entry.target.getAttribute('id');
-        dockBtns.forEach(btn => {
-          btn.classList.toggle('active', btn.getAttribute('href') === `#${id}`);
-        });
+        setActiveDock(entry.target.getAttribute('id'));
       }
     });
   }, {
@@ -63,10 +74,8 @@ function initScrollSpy() {
 
   // Ensure last section (#contact) activates when scrolled to the bottom
   window.addEventListener('scroll', () => {
-    if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 40) {
-      dockBtns.forEach(btn => {
-        btn.classList.toggle('active', btn.getAttribute('href') === '#contact');
-      });
+    if (isAtBottom()) {
+      setActiveDock('contact');
     }
   }, { passive: true });
 }

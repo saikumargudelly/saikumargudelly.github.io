@@ -501,20 +501,21 @@ ul {
 /* ── PROJECTS SECTION (CLEAN CARDS WITH ALIGNED TECH STACK) ── */
 .projects-grid {
   display: grid;
-  grid-template-columns: 1fr;
+  grid-template-columns: minmax(0, 1fr);
   gap: 20px;
   padding: 0 4px;
 }
 
 @media (min-width: 768px) {
   .projects-grid {
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
 
 .project-card {
   display: flex;
   flex-direction: column;
+  min-width: 0;
   padding: 20px;
   border-radius: 16px;
   border: 1px solid var(--border);
@@ -535,6 +536,7 @@ ul {
   align-items: center;
   justify-content: space-between;
   gap: 10px;
+  min-width: 0;
 }
 
 .project-card-title-group {
@@ -709,13 +711,14 @@ ul {
 .projects-more-inner {
   min-height: 0;
   display: grid;
-  grid-template-columns: 1fr;
+  grid-template-columns: minmax(0, 1fr);
   gap: 20px;
+  padding: 0 4px;
 }
 
 @media (min-width: 768px) {
   .projects-more-inner {
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
 
@@ -770,14 +773,14 @@ ul {
 /* ── SKILLS SECTION (AUTHENTIC OFFICIAL ICONS + ANKIT HOVER EFFECT) ── */
 .skills-grid {
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 12px;
   padding: 0 4px;
 }
 
 @media (min-width: 540px) {
   .skills-grid {
-    grid-template-columns: repeat(4, 1fr);
+    grid-template-columns: repeat(4, minmax(0, 1fr));
   }
 }
 
@@ -786,6 +789,7 @@ ul {
   align-items: center;
   justify-content: center;
   gap: 8px;
+  min-width: 0;
   padding: 10px 12px;
   border-radius: 10px;
   background: var(--bg-card);
@@ -796,6 +800,21 @@ ul {
   white-space: nowrap;
   cursor: default;
   transition: all 0.2s var(--ease);
+}
+
+@media (max-width: 480px) {
+  .skills-grid {
+    gap: 10px;
+  }
+  .skill-chip {
+    padding: 9px 10px;
+    font-size: 0.78rem;
+    gap: 6px;
+  }
+  .skill-chip .skill-icon {
+    width: 16px;
+    height: 16px;
+  }
 }
 
 .skill-icon {
@@ -950,8 +969,16 @@ ul {
 }
 
 @media (max-width: 480px) {
+  .bottom-dock {
+    max-width: calc(100vw - 24px);
+    gap: 4px;
+    padding: 4px 6px;
+  }
   .dock-btn {
-    padding: 8px 10px;
+    min-width: 44px;
+    min-height: 44px;
+    justify-content: center;
+    padding: 10px 12px;
   }
   .dock-btn span {
     display: none;
