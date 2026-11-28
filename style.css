@@ -790,32 +790,6 @@ ul {
   transform: translateX(-4px);
 }
 
-/* ── GITHUB CONTRIBUTION STATS SECTION ── */
-.github-stats-container {
-  display: flex;
-  flex-direction: column;
-  gap: 16px;
-  padding: 0 4px;
-}
-
-.github-graph-card {
-  padding: 18px;
-  border-radius: 14px;
-  border: 1px solid var(--border);
-  background: var(--bg-card);
-  display: flex;
-  flex-direction: column;
-  gap: 12px;
-  overflow-x: auto;
-}
-
-.github-graph-img {
-  width: 100%;
-  min-width: 600px;
-  height: auto;
-  display: block;
-}
-
 /* ── FLOATING BOTTOM BLUR OVERLAY & DOCK (4 ITEMS ONLY) ── */
 .dock-backdrop-blur {
   pointer-events: none;
