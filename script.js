@@ -1,6 +1,6 @@
 const EMAIL_ADDRESS = 'gudellysaikumar@gmail.com';
 const LINKEDIN_URL = 'https://www.linkedin.com/in/saikumar-gudelly/';
-const GITHUB_URL = 'https://github.com/ishvyn';
+const GITHUB_URL = 'https://github.com/saikumargudelly';
 const GITLAB_URL = 'https://gitlab.com/saikumargudelly';
 const X_URL = 'https://x.com/g_saikumar_';
 
@@ -258,7 +258,7 @@ function initCommandPalette() {
     {
       group: 'Actions',
       label: 'Open GitHub',
-      meta: '@ishvyn ↗',
+      meta: '@saikumargudelly ↗',
       run: () => window.open(GITHUB_URL, '_blank', 'noopener,noreferrer')
     },
     {
