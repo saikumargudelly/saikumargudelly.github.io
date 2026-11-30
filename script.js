@@ -131,9 +131,22 @@ function initExperienceCollapsible() {
     const toggleBtn = row.querySelector('.exp-toggle-btn');
     if (!toggleBtn) return;
 
-    toggleBtn.addEventListener('click', () => {
+    function toggleRow() {
       const isOpen = row.classList.toggle('open');
       toggleBtn.setAttribute('aria-expanded', String(isOpen));
+    }
+
+    toggleBtn.addEventListener('click', (e) => {
+      if (e.target.closest('a')) return;
+      toggleRow();
+    });
+
+    toggleBtn.addEventListener('keydown', (e) => {
+      if (e.target.closest('a')) return;
+      if (e.key === 'Enter' || e.key === ' ') {
+        e.preventDefault();
+        toggleRow();
+      }
     });
   });
 }

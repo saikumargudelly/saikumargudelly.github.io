@@ -959,6 +959,16 @@ input:focus-visible,
   color: var(--text);
 }
 
+.exp-company-link {
+  color: inherit;
+  border-bottom: 1px solid transparent;
+  transition: border-color 0.15s var(--ease);
+}
+
+.exp-company-link:hover {
+  border-bottom-color: var(--text);
+}
+
 .exp-badge {
   font-family: var(--font-mono);
   font-size: 0.7rem;
