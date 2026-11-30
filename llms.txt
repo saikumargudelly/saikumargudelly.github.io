@@ -1,0 +1,48 @@
+# Saikumar Gudelly
+
+> Oracle Techno-Functional Consultant & AI Developer with 4+ years of experience engineering enterprise integrations (OFSC, OIC, Siebel CRM) at Infosys and TCS. On the side, builds open-source autonomous AI protocols and developer intelligence platforms.
+
+- Location: Hyderabad, India
+- Website: https://saikumargudelly.is-a.dev/
+- Email: gudellysaikumar@gmail.com
+- LinkedIn: https://www.linkedin.com/in/saikumar-gudelly/
+- GitHub: https://github.com/ishvyn
+- GitLab: https://gitlab.com/saikumargudelly
+- X: https://x.com/g_saikumar_
+
+## Experience
+
+- **Infosys** (American Electric Power) — Oracle OFSC & Siebel Developer (Oct 2024 – Current)
+  - Engineered custom Oracle Field Service Cloud (OFSC) plugins, custom actions, routing rules, and dispatch workflows.
+  - Built bidirectional data synchronization pipelines between OFSC and on-premise SIM databases using Oracle Integration Cloud (OIC).
+  - Implemented automated crew and employee synchronization from ARCOS to OFSC via OIC and Autonomous ATP Databases.
+
+- **Tata Consultancy Services** (Canon Global) — Siebel CRM Developer & Support Engineer (Feb 2022 – Aug 2024)
+  - Customized Siebel CRM business objects, e-Script, workflows, and EAI integration adapters for Canon's worldwide teams.
+  - Developed spare-part ordering digital workflows using Oracle Visual Builder and enterprise SOAP/REST endpoints.
+  - Maintained 24x7 enterprise infrastructure with 99.9% uptime, resolving P1/P2 production incidents with zero client escalations.
+
+- **Open Source & AI Tooling** (Self-Directed) — Open Source Contributor & AI Developer (2024 – Current)
+  - Contributed to spotifast (Rust Spotify client), engineering cross-device playback state synchronization and cache reconciliation across Spotify Connect devices.
+  - Authored fastapi-a2a, a Python framework enabling Agent-to-Agent protocol communication between autonomous nodes.
+  - Developed repodar, a real-time GitHub ecosystem radar with sustainability scores and LLM analyst reports.
+  - Created chanakya-ai, an AI financial coach with personalized budgeting and emotional wealth tracking.
+
+## Projects
+
+- **Repodar** (Product): Real-time GitHub ecosystem intelligence platform tracking repository health, community growth velocity, and AI-generated sustainability scores. Live Demo: https://repodar.vercel.app/landing
+- **fastapi-a2a** (AI Protocol): Zero-friction Python framework enabling Agent-to-Agent (A2A) protocol communication between autonomous nodes with a single decorator. Source: https://gitlab.com/saikumargudelly/fastapi-a2a
+- **spotifast** (Open Source · Contributor, Author: crmne): Ultra-lightweight native Spotify desktop client written in Rust (egui & librespot). Source: https://github.com/crmne/spotifast
+- **streamsurf_tv** (Android TV): Fast, private, remote-first web browser engineered from the ground up for Android TV & Google TV with built-in ad blocker and NextDNS integration. Source: https://gitlab.com/saikumargudelly/streamsurf_tv
+- **OFSC Plugin Boilerplate** (Enterprise): Production boilerplate for Oracle Field Service HTML5 Plugins featuring parallel OAuth token caching for ERP/CX/OIC, Oracle Redwood design, and barcode scanner integration. Source: https://gitlab.com/saikumargudelly/oracle-field-service-plugin-template
+- **chanakya-ai** (Fintech AI): AI-powered financial wellness coach combining behavioral psychology with automated budgeting, wealth intelligence, and conversational advice.
+- **OFSC REST API Toolkit** (Oracle Cloud): Production-grade Postman collection spanning 253 endpoints with 100% coverage of Oracle Field Service Cloud API and automated OAuth token caching. Source: https://gitlab.com/saikumargudelly/ofsc-api-postman-collection
+- **Oracle Fusion Cloud API Suite** (Cloud ERP): Comprehensive Postman API collection for Oracle Fusion Cloud Applications Common Features (Release 26C) spanning Cloud ERP, SCM, and HCM integrations. Source: https://gitlab.com/saikumargudelly/oracle-fusion-rest-api-collection
+
+## Tech Stack
+
+- **01 Languages**: Python, JavaScript, TypeScript, SQL, Siebel eScript
+- **02 Enterprise**: Oracle OFSC, Oracle OIC, Siebel CRM, Oracle Visual Builder
+- **03 Backend**: FastAPI, Node.js, PostgreSQL, Redis, AI Agents (A2A)
+- **04 Frontend**: Next.js, React, Tailwind CSS
+- **05 Workflow & AI**: Claude (https://claude.ai/), Cursor (https://cursor.com/), Gemini (https://gemini.google.com/), ChatGPT (https://chatgpt.com/), Git (https://git-scm.com/), GitHub (https://github.com/), Docker (https://www.docker.com/), Vercel (https://vercel.com/)

@@ -1,513 +1,1309 @@
 <!DOCTYPE html>
 <html lang="en" data-theme="dark">
+
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Saikumar Gudelly — Oracle & AI Consultant with 4+ years of experience building enterprise integrations (OFSC & Siebel) at Infosys and TCS." />
+  <meta name="description"
+    content="Saikumar Gudelly — Oracle & AI Consultant with 4+ years of experience building enterprise integrations (OFSC & Siebel) at Infosys and TCS." />
   <meta name="author" content="Saikumar Gudelly" />
-  <meta name="theme-color" content="#0A0A0B" />
+  <meta name="theme-color" content="#09090B" />
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="Saikumar Gudelly — Developer & AI Consultant" />
-  <meta property="og:description" content="4+ years of enterprise Oracle integrations, OFSC plugins, and AI implementations" />
+  <meta property="og:title" content="Saikumar Gudelly — Oracle Techno-Functional Consultant & AI Developer" />
+  <meta property="og:description"
+    content="4+ years of enterprise Oracle integrations, OFSC plugins, and AI implementations." />
   <meta property="og:url" content="https://saikumargudelly.is-a.dev/" />
   <link rel="canonical" href="https://saikumargudelly.is-a.dev/" />
   <meta name="twitter:card" content="summary" />
-  <meta name="twitter:creator" content="@saikumargudelly" />
-  <title>Saikumar Gudelly — Developer &amp; AI Consultant</title>
+  <meta name="twitter:creator" content="@g_saikumar_" />
+  <title>Saikumar Gudelly — Oracle Consultant &amp; AI Developer</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
-  <link rel="icon" type="image/x-icon" href="favicon.ico" />
-  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png" />
-  <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500&family=Geist:wght@400;500;600;700&display=swap"
+    rel="stylesheet" />
+  <link rel="icon" type="image/svg+xml" sizes="any"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cstyle%3E.b%7Bfill:%2309090B%7D.f%7Bfill:%23FAFAFA%7D@media(prefers-color-scheme:dark)%7B.b%7Bfill:%23FAFAFA%7D.f%7Bfill:%2309090B%7D%7D%3C/style%3E%3Crect class='b' width='32' height='32' rx='4'/%3E%3Cpath class='f' d='M5 7h9v3H5zm-2 3h3v4H3zm2 4h7v3H5zm6 3h3v4h-3zm-8 4h9v3H3zM19 7h10v3H19zm-2 3h3v11h-3zm5 4h7v3h-7zm4 3h3v4h-3zm-7 4h10v3H19z'/%3E%3C/svg%3E" />
   <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png" />
   <link rel="stylesheet" href="style.css" />
 </head>
+
 <body>
 
-  <!-- BACKGROUND GRADIENT BLUR BEHIND DOCK -->
-  <div class="dock-backdrop-blur" aria-hidden="true"></div>
+  <!-- STICKY TOP HAIRLINE HEADER -->
+  <header class="top-nav">
+    <div class="container-rail screen-line-top screen-line-bottom nav-inner">
+      <a href="#top" class="brand-mark" title="Saikumar Gudelly — Home" aria-label="Home">
+        <svg class="brand-svg" viewBox="3 7 26 17" fill="none" aria-hidden="true">
+          <path d="M5 7h9v3H5zm-2 3h3v4H3zm2 4h7v3H5zm6 3h3v4h-3zm-8 4h9v3H3zM19 7h10v3H19zm-2 3h3v11h-3zm5 4h7v3h-7zm4 3h3v4h-3zm-7 4h10v3H19z"
+            fill="currentColor" />
+        </svg>
+      </a>
 
-  <!-- FLOATING BOTTOM DOCK -->
-  <nav class="bottom-dock" aria-label="Navigation">
-    <a href="#home" class="dock-btn active" title="Home">
-      <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"/></svg>
-      <span>Home</span>
-    </a>
-    <a href="#experience" class="dock-btn" title="Experience">
-      <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M21 13.255A23.931 23.931 0 0112 15c-3.183 0-6.22-.62-9-1.745M16 6V4a2 2 0 00-2-2h-4a2 2 0 00-2 2v2m4 6h.01M5 20h14a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
-      <span>Experience</span>
-    </a>
-    <a href="#projects" class="dock-btn" title="Projects">
-      <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"/></svg>
-      <span>Projects</span>
-    </a>
-    <a href="#skills" class="dock-btn" title="Skills">
-      <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2V6zM14 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2V6zM4 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2v-2zM14 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2v-2z"/></svg>
-      <span>Skills</span>
-    </a>
-    <a href="#contact" class="dock-btn" title="Contact">
-      <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
-      <span>Contact</span>
-    </a>
-  </nav>
+      <div class="nav-right">
+        <nav class="nav-links" aria-label="Primary Navigation">
+          <a href="#experience" class="nav-link">Experience</a>
+          <a href="#projects" class="nav-link">Projects</a>
+          <a href="#skills" class="nav-link">Stack</a>
+          <a href="#contact" class="nav-link">Contact</a>
+        </nav>
 
-  <!-- MAIN WRAPPER (CENTERED WITH BORDER-X) -->
-  <main class="portfolio-container">
+        <div class="nav-sep" aria-hidden="true"></div>
 
-    <!-- HERO / ABOUT -->
-    <header id="home" class="hero-section">
-      
-      <!-- Top Status Pill + Theme Toggle -->
-      <div class="hero-top-bar">
-        <div class="status-pill">
-          <span class="status-dot"></span>
-          <span>Oracle Consultant &amp; AI Developer</span>
-        </div>
+        <button type="button" id="cmdk-trigger" class="cmdk-btn" aria-label="Open command menu (Command+K)"
+          title="Search / Actions (⌘K)">
+          <svg width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"
+            aria-hidden="true">
+            <circle cx="11" cy="11" r="8" />
+            <path stroke-linecap="round" d="M21 21l-4.35-4.35" />
+          </svg>
+          <kbd class="cmdk-kbd">⌘K</kbd>
+        </button>
 
-        <div class="hero-controls">
-          <button id="theme-btn" class="icon-control-btn" title="Toggle theme" aria-label="Toggle theme">
-            <svg id="theme-icon" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z"/></svg>
-          </button>
-        </div>
-      </div>
-
-      <!-- Main Intro Row -->
-      <div class="hero-main-row">
-        <div class="hero-profile-slot">
-          <!-- Portrait swap: replace .hero-monogram with <img src="assets/portrait.jpg" alt="Saikumar Gudelly" class="hero-avatar" /> -->
-          <div class="hero-monogram" aria-hidden="true">
-            <svg width="28" height="28" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
-              <rect x="2" y="2" width="28" height="28" rx="7" stroke="currentColor" stroke-width="1.5" stroke-opacity="0.28"/>
-              <text x="16" y="20.5" text-anchor="middle" fill="currentColor" font-family="Space Grotesk, sans-serif" font-size="13" font-weight="700" letter-spacing="-0.03em">SG</text>
-            </svg>
-          </div>
-          <div class="hero-intro">
-            <h1 class="hero-name">Saikumar Gudelly</h1>
-          </div>
-        </div>
-      </div>
-
-      <!-- Bio -->
-      <p class="hero-bio">
-        <strong>Oracle Techno-Functional Consultant &amp; AI Developer</strong> with <strong>4+ years</strong> of experience engineering enterprise integrations (OFSC, OIC, Siebel CRM) at <strong>Infosys</strong> and <strong>TCS</strong>. On the side, I build open-source autonomous AI protocols and developer intelligence platforms.
-      </p>
-
-      <!-- Actions & Socials Row -->
-      <div class="hero-actions-row">
-        <div class="hero-cta-buttons">
-          <a href="mailto:gudellysaikumar@gmail.com?subject=Work%20Enquiry%20-%20Oracle%20%26%20AI" class="btn-work">
-            <svg width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
-            <span>Work with me</span>
-          </a>
-          <a href="mailto:gudellysaikumar@gmail.com?subject=Resume%20Request" class="btn-resume" title="Request Resume PDF via Email">
-            <svg width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
-            <span>Request Resume</span>
-          </a>
-        </div>
-
-        <div class="hero-social-links">
-          <!-- Temporarily hidden while GitHub profile is unavailable: https://github.com/saikumargudelly -->
-          <a href="https://linkedin.com/in/saikumar-gudelly" target="_blank" rel="noopener noreferrer" class="social-pill-btn" title="LinkedIn" aria-label="LinkedIn">
-            <svg fill="currentColor" viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
-          </a>
-        </div>
-      </div>
-    </header>
-
-    <!-- EXPERIENCE SECTION -->
-    <section id="experience">
-      <div class="section-title-bar">Experience</div>
-
-      <div class="experience-list">
-
-        <!-- Role 1: Infosys / AEP (Expanded by default) -->
-        <article class="exp-card open">
-          <div class="exp-icon-box">
-            <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M21 13.255A23.931 23.931 0 0112 15c-3.183 0-6.22-.62-9-1.745M16 6V4a2 2 0 00-2-2h-4a2 2 0 00-2 2v2m4 6h.01M5 20h14a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
-          </div>
-          <div class="exp-main">
-            <button type="button" class="exp-toggle-btn" aria-expanded="true">
-              <div class="exp-header-info">
-                <div class="exp-company-row">
-                  <h3 class="exp-company">Infosys</h3>
-                  <span class="exp-client-badge">American Electric Power</span>
-                  <svg class="exp-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18l6-6-6-6"/></svg>
-                </div>
-                <p class="exp-role">Oracle OFSC &amp; Siebel Developer</p>
-              </div>
-              <div class="exp-date-box">
-                <span class="exp-date exp-date-current">Oct 2024 – Current</span>
-              </div>
-            </button>
-            <div class="exp-collapse-body">
-              <div class="exp-collapse-inner">
-                <ul class="exp-bullets">
-                  <li>Engineered custom Oracle Field Service Cloud (OFSC) plugins, custom actions, routing rules, and dispatch workflows.</li>
-                  <li>Built bidirectional data synchronization pipelines between OFSC and on-premise SIM databases using Oracle Integration Cloud (OIC).</li>
-                  <li>Implemented automated crew and employee synchronization from ARCOS to OFSC via OIC and Autonomous ATP Databases.</li>
-                </ul>
-              </div>
-            </div>
-          </div>
-        </article>
-
-        <!-- Role 2: TCS / Canon -->
-        <article class="exp-card">
-          <div class="exp-icon-box">
-            <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M21 13.255A23.931 23.931 0 0112 15c-3.183 0-6.22-.62-9-1.745M16 6V4a2 2 0 00-2-2h-4a2 2 0 00-2 2v2m4 6h.01M5 20h14a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
-          </div>
-          <div class="exp-main">
-            <button type="button" class="exp-toggle-btn" aria-expanded="false">
-              <div class="exp-header-info">
-                <div class="exp-company-row">
-                  <h3 class="exp-company">Tata Consultancy Services</h3>
-                  <span class="exp-client-badge">Canon Global</span>
-                  <svg class="exp-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18l6-6-6-6"/></svg>
-                </div>
-                <p class="exp-role">Siebel CRM Developer &amp; Support Engineer</p>
-              </div>
-              <div class="exp-date-box">
-                <span class="exp-date">Feb 2022 – Aug 2024</span>
-              </div>
-            </button>
-            <div class="exp-collapse-body">
-              <div class="exp-collapse-inner">
-                <ul class="exp-bullets">
-                  <li>Customized Siebel CRM business objects, e-Script, workflows, and EAI integration adapters for Canon's worldwide teams.</li>
-                  <li>Developed spare-part ordering digital workflows using Oracle Visual Builder and enterprise SOAP/REST endpoints.</li>
-                  <li>Maintained 24×7 enterprise infrastructure with 99.9% uptime, resolving P1/P2 production incidents with zero client escalations.</li>
-                </ul>
-              </div>
-            </div>
-          </div>
-        </article>
-
-        <!-- Role 3: Open Source & AI Tooling -->
-        <article class="exp-card">
-          <div class="exp-icon-box">
-            <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"/></svg>
-          </div>
-          <div class="exp-main">
-            <button type="button" class="exp-toggle-btn" aria-expanded="false">
-              <div class="exp-header-info">
-                <div class="exp-company-row">
-                  <h3 class="exp-company">Open Source &amp; AI Tooling</h3>
-                  <span class="exp-client-badge">Self-Directed</span>
-                  <svg class="exp-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18l6-6-6-6"/></svg>
-                </div>
-                <p class="exp-role">Open Source Contributor &amp; AI Developer</p>
-              </div>
-              <div class="exp-date-box">
-                <span class="exp-date exp-date-current">2024 – Current</span>
-              </div>
-            </button>
-            <div class="exp-collapse-body">
-              <div class="exp-collapse-inner">
-                <ul class="exp-bullets">
-                  <li>Contributed to <strong>spotifast</strong> (Rust Spotify client), engineering cross-device playback state synchronization and cache reconciliation across Spotify Connect devices.</li>
-                  <li>Authored <strong>fastapi-a2a</strong>, a Python framework enabling Agent-to-Agent protocol communication between autonomous nodes.</li>
-                  <li>Developed <strong>repodar</strong>, a real-time GitHub ecosystem radar with sustainability scores and LLM analyst reports.</li>
-                  <li>Created <strong>chanakya-ai</strong>, an AI financial coach with personalized budgeting and emotional wealth tracking.</li>
-                </ul>
-              </div>
-            </div>
-          </div>
-        </article>
-
-      </div>
-    </section>
-
-    <!-- PROJECTS SECTION -->
-    <section id="projects">
-      <div class="section-title-bar">Projects</div>
-
-      <!-- Initial 4 Featured Standout Projects -->
-      <div class="projects-grid">
-
-        <!-- Project 1: Repodar -->
-        <article class="project-card">
-          <div class="project-card-header">
-            <div class="project-header-top">
-              <h3 class="project-name">Repodar</h3>
-              <a href="https://repodar.vercel.app/landing" target="_blank" rel="noopener noreferrer" class="project-action-pill project-action-demo" title="Open Live Demo">
-                <span>Live Demo ↗</span>
-              </a>
-            </div>
-            <span class="project-category-label">Product</span>
-          </div>
-          <p class="project-desc">
-            Real-time GitHub ecosystem intelligence platform tracking repository health, community growth velocity, and AI-generated sustainability scores.
-          </p>
-          <div class="project-tech-stack">
-            <span class="tech-pill">Next.js</span>
-            <span class="tech-pill">FastAPI</span>
-            <span class="tech-pill">PostgreSQL</span>
-            <span class="tech-pill">Tailwind CSS</span>
-          </div>
-        </article>
-
-        <!-- Project 2: fastapi-a2a -->
-        <article class="project-card">
-          <div class="project-card-header">
-            <div class="project-header-top">
-              <h3 class="project-name">fastapi-a2a</h3>
-              <a href="https://gitlab.com/saikumargudelly/fastapi-a2a" target="_blank" rel="noopener noreferrer" class="project-action-pill project-action-source" title="View fastapi-a2a Source on GitLab">
-                <span>Source ↗</span>
-              </a>
-            </div>
-            <span class="project-category-label">AI Protocol</span>
-          </div>
-          <p class="project-desc">
-            Zero-friction Python framework enabling Agent-to-Agent (A2A) protocol communication between autonomous nodes with a single decorator.
-          </p>
-          <div class="project-tech-stack">
-            <span class="tech-pill">Python</span>
-            <span class="tech-pill">FastAPI</span>
-            <span class="tech-pill">AI Agents</span>
-            <span class="tech-pill">REST APIs</span>
-          </div>
-        </article>
-
-        <!-- Project 3: spotifast (Open Source Contribution) -->
-        <article class="project-card">
-          <div class="project-card-header">
-            <div class="project-header-top">
-              <h3 class="project-name">spotifast</h3>
-              <a href="https://github.com/crmne/spotifast" target="_blank" rel="noopener noreferrer" class="project-action-pill project-action-source" title="View crmne/spotifast Source on GitHub">
-                <span>Source ↗</span>
-              </a>
-            </div>
-            <span class="project-category-label">Open Source</span>
-          </div>
-          <div class="project-meta-row">
-            <span class="project-badge-contributed">Contributed</span>
-            <span class="project-author-note">Author: <strong>crmne</strong></span>
-            <span class="project-meta-separator">•</span>
-            <span class="project-role-note"><strong>Open Source Contributor</strong></span>
-          </div>
-          <p class="project-desc">
-            Contributed to <strong>crmne/spotifast</strong> — an ultra-lightweight, native Spotify desktop client written in Rust (egui &amp; librespot). Engineered cross-device state synchronization and library cache reconciliation with minimal memory overhead.
-          </p>
-          <div class="project-tech-stack">
-            <span class="tech-pill">Rust</span>
-            <span class="tech-pill">Spotify Connect</span>
-            <span class="tech-pill">Desktop GUI</span>
-            <span class="tech-pill">WebAudio</span>
-          </div>
-        </article>
-
-        <!-- Project 4: streamsurf_tv (Android TV) -->
-        <article class="project-card">
-          <div class="project-card-header">
-            <div class="project-header-top">
-              <h3 class="project-name">streamsurf_tv</h3>
-              <a href="https://gitlab.com/saikumargudelly/streamsurf_tv" target="_blank" rel="noopener noreferrer" class="project-action-pill project-action-source" title="View streamsurf_tv Source on GitLab">
-                <span>Source ↗</span>
-              </a>
-            </div>
-            <span class="project-category-label">Android TV</span>
-          </div>
-          <p class="project-desc">
-            Fast, private, remote-first web browser engineered from the ground up for Android TV &amp; Google TV with built-in ad blocker and NextDNS integration.
-          </p>
-          <div class="project-tech-stack">
-            <span class="tech-pill">Kotlin</span>
-            <span class="tech-pill">Android TV</span>
-            <span class="tech-pill">NextDNS</span>
-            <span class="tech-pill">Ad-Blocker</span>
-          </div>
-        </article>
-
-      </div>
-
-      <!-- Expandable Grid: Additional 4 Projects -->
-      <div class="projects-more-container" id="projects-more-container">
-        <div class="projects-more-inner">
-
-          <!-- Project 5: Oracle Field Service Plugin Template -->
-          <article class="project-card">
-            <div class="project-card-header">
-              <div class="project-header-top">
-                <h3 class="project-name">OFSC Plugin Boilerplate</h3>
-                <a href="https://gitlab.com/saikumargudelly/oracle-field-service-plugin-template" target="_blank" rel="noopener noreferrer" class="project-action-pill project-action-source" title="View OFSC Plugin Boilerplate Source on GitLab">
-                  <span>Source ↗</span>
-                </a>
-              </div>
-              <span class="project-category-label">Enterprise</span>
-            </div>
-            <p class="project-desc">
-              Production boilerplate for Oracle Field Service HTML5 Plugins featuring parallel OAuth token caching for ERP/CX/OIC, Oracle Redwood design, and barcode scanner integration.
-            </p>
-            <div class="project-tech-stack">
-              <span class="tech-pill">Oracle OFSC</span>
-              <span class="tech-pill">JavaScript</span>
-              <span class="tech-pill">Redwood UI</span>
-              <span class="tech-pill">OAuth 2.0</span>
-            </div>
-          </article>
-
-          <!-- Project 6: chanakya-ai (repo link omitted while GitHub repo is unavailable: https://github.com/saikumargudelly/chanakya-ai) -->
-          <article class="project-card">
-            <div class="project-card-header">
-              <div class="project-header-top">
-                <h3 class="project-name">chanakya-ai</h3>
-              </div>
-              <span class="project-category-label">Fintech AI</span>
-            </div>
-            <p class="project-desc">
-              AI-powered financial wellness coach combining behavioral psychology with automated budgeting, wealth intelligence, and conversational advice.
-            </p>
-            <div class="project-tech-stack">
-              <span class="tech-pill">Python</span>
-              <span class="tech-pill">OpenAI</span>
-              <span class="tech-pill">TypeScript</span>
-              <span class="tech-pill">Tailwind CSS</span>
-            </div>
-          </article>
-
-          <!-- Project 7: OFSC API Toolkit -->
-          <article class="project-card">
-            <div class="project-card-header">
-              <div class="project-header-top">
-                <h3 class="project-name">OFSC REST API Toolkit</h3>
-                <a href="https://gitlab.com/saikumargudelly/ofsc-api-postman-collection" target="_blank" rel="noopener noreferrer" class="project-action-pill project-action-source" title="View OFSC REST API Toolkit Source on GitLab">
-                  <span>Source ↗</span>
-                </a>
-              </div>
-              <span class="project-category-label">Oracle Cloud</span>
-            </div>
-            <p class="project-desc">
-              Production-grade Postman collection spanning 253 endpoints with 100% coverage of Oracle Field Service Cloud API and automated OAuth token caching.
-            </p>
-            <div class="project-tech-stack">
-              <span class="tech-pill">Oracle OFSC</span>
-              <span class="tech-pill">Postman</span>
-              <span class="tech-pill">REST APIs</span>
-              <span class="tech-pill">Automation</span>
-            </div>
-          </article>
-
-          <!-- Project 8: Oracle Fusion Cloud REST API Suite -->
-          <article class="project-card">
-            <div class="project-card-header">
-              <div class="project-header-top">
-                <h3 class="project-name">Oracle Fusion Cloud API Suite</h3>
-                <a href="https://gitlab.com/saikumargudelly/oracle-fusion-rest-api-collection" target="_blank" rel="noopener noreferrer" class="project-action-pill project-action-source" title="View Oracle Fusion Cloud API Suite Source on GitLab">
-                  <span>Source ↗</span>
-                </a>
-              </div>
-              <span class="project-category-label">Cloud ERP</span>
-            </div>
-            <p class="project-desc">
-              Comprehensive Postman API collection for Oracle Fusion Cloud Applications Common Features (Release 26C) spanning Cloud ERP, SCM, and HCM integrations.
-            </p>
-            <div class="project-tech-stack">
-              <span class="tech-pill">Oracle Fusion</span>
-              <span class="tech-pill">Cloud ERP</span>
-              <span class="tech-pill">Postman</span>
-              <span class="tech-pill">REST APIs</span>
-            </div>
-          </article>
-
-        </div>
-      </div>
-
-      <!-- Action Row: See More / See Less Button -->
-      <div class="projects-actions-bar">
-        <button type="button" class="btn-see-more" id="projects-see-more-btn" aria-expanded="false" aria-controls="projects-more-container">
-          <span id="projects-see-more-text">See more</span>
-          <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+        <button type="button" id="theme-btn" class="icon-btn" title="Toggle theme" aria-label="Toggle Dark/Light theme">
+          <svg id="theme-icon" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"
+            viewBox="0 0 24 24" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round"
+              d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z" />
+          </svg>
         </button>
       </div>
-    </section>
+    </div>
+  </header>
 
-    <!-- SKILLS SECTION (CATEGORIZED HORIZONTAL ROWS) -->
-    <section id="skills">
-      <div class="section-title-bar">Skills</div>
+  <main id="top" class="page-main">
+    <div class="container-rail main-rail">
 
-      <div class="skills-list">
-        <div class="skill-row">
-          <span class="skill-category-label">Enterprise &amp; Oracle Cloud</span>
-          <div class="skill-tags">
-            <span class="skill-tag">Oracle OFSC</span>
-            <span class="skill-tag">Oracle OIC</span>
-            <span class="skill-tag">Siebel CRM</span>
-          </div>
-        </div>
-
-        <div class="skill-row">
-          <span class="skill-category-label">Backend &amp; AI</span>
-          <div class="skill-tags">
-            <span class="skill-tag">Python</span>
-            <span class="skill-tag">FastAPI</span>
-            <span class="skill-tag">Node.js</span>
-            <span class="skill-tag">PostgreSQL</span>
-            <span class="skill-tag">Redis</span>
-          </div>
-        </div>
-
-        <div class="skill-row">
-          <span class="skill-category-label">Frontend &amp; UI</span>
-          <div class="skill-tags">
-            <span class="skill-tag">TypeScript</span>
-            <span class="skill-tag">JavaScript</span>
-            <span class="skill-tag">Next.js</span>
-            <span class="skill-tag">React</span>
-            <span class="skill-tag">Tailwind CSS</span>
-          </div>
-        </div>
-
-        <div class="skill-row">
-          <span class="skill-category-label">Tooling &amp; Infra</span>
-          <div class="skill-tags">
-            <span class="skill-tag">Docker</span>
-            <span class="skill-tag">Git / GitHub</span>
-            <span class="skill-tag">Postman</span>
+      <!-- ARCHITECTURAL DIMENSION BAR (CHANHDAI.COM 768 MEASURE ON DESKTOP) -->
+      <div class="top-dimension-wrap" aria-hidden="true">
+        <div class="dimension-ruler">
+          <span class="dimension-ext dimension-ext-l"></span>
+          <span class="dimension-ext dimension-ext-r"></span>
+          <div class="dimension-line-row">
+            <svg width="9" height="7" viewBox="0 0 9 7" fill="none" stroke="currentColor" stroke-width="1"
+              stroke-linejoin="round">
+              <path d="M.5 3.5 8.5.5v6Z" />
+            </svg>
+            <span class="dimension-bar"></span>
+            <span class="dimension-value">768</span>
+            <span class="dimension-bar"></span>
+            <svg width="9" height="7" viewBox="0 0 9 7" fill="none" stroke="currentColor" stroke-width="1"
+              stroke-linejoin="round" style="transform:scaleX(-1)">
+              <path d="M.5 3.5 8.5.5v6Z" />
+            </svg>
           </div>
         </div>
       </div>
-    </section>
 
-    <!-- CONTACT SECTION -->
-    <section id="contact">
-      <div class="section-title-bar">Contact</div>
+      <!-- HERO ARCHITECTURAL SPLIT CELL -->
+      <section class="hero-grid screen-line-top screen-line-bottom" aria-label="Profile">
+        <!-- Large Cursor-Reactive Isometric SG Cover (col-span-2 on mobile, col 2 row 1 on desktop) -->
+        <figure id="hero-banner" class="hero-banner-cell" aria-hidden="true">
+          <svg class="hero-banner-svg" viewBox="0 0 556 354" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <pattern id="sg-face-pattern" x="0" y="0" width="10" height="10" patternUnits="userSpaceOnUse">
+                <path d="M-1 1l2 -2M0 10l10 -10M9 11l2 -2" stroke="var(--hero-pattern)" stroke-width="1" />
+              </pattern>
+              <g id="sg-face-fill">
+                <path
+                  d="M28.21 205.00L166.78 125.00L208.35 149.00L111.35 205.00L152.92 229.00L249.92 173.00L374.62 245.00L236.06 325.00L194.49 301.00L291.48 245.00L249.92 221.00L152.92 277.00Z" />
+                <path
+                  d="M180.63 85.00L319.20 5.00L360.77 29.00L263.77 85.00L388.48 157.00L443.90 125.00L402.34 101.00L374.62 117.00L333.05 93.00L402.34 53.00L527.04 125.00L388.48 205.00Z" />
+              </g>
+              <path id="sg-stroke"
+                d="M28.21 205.00L166.78 125.00M166.78 125.00L208.35 149.00M208.35 149.00L111.35 205.00M208.35 173.00L131.05 217.62M208.35 149.00L208.35 173.00M111.35 205.00L152.92 229.00M152.92 229.00L249.92 173.00M249.92 173.00L374.62 245.00M374.62 245.00L236.06 325.00M374.62 269.00L236.06 349.00M374.62 245.00L374.62 269.00M236.06 325.00L236.06 349.00M236.06 325.00L194.49 301.00M236.06 349.00L194.49 325.00M194.49 301.00L194.49 325.00M194.49 301.00L291.48 245.00M291.48 245.00L249.92 221.00M271.35 257.38L249.92 245.00M249.92 221.00L249.92 245.00M249.92 221.00L152.92 277.00M249.92 245.00L152.92 301.00M152.92 277.00L152.92 301.00M152.92 277.00L28.21 205.00M152.92 301.00L28.21 229.00M28.21 205.00L28.21 229.00M180.63 85.00L319.20 5.00M319.20 5.00L360.77 29.00M360.77 29.00L263.77 85.00M360.77 53.00L283.47 97.62M360.77 29.00L360.77 53.00M263.77 85.00L388.48 157.00M388.48 157.00L443.90 125.00M443.90 125.00L402.34 101.00M423.77 137.38L402.34 125.00M402.34 101.00L402.34 125.00M402.34 101.00L374.62 117.00M402.34 125.00L374.62 141.00M374.62 117.00L374.62 141.00M374.62 117.00L333.05 93.00M374.62 141.00L333.05 117.00M333.05 93.00L333.05 117.00M333.05 93.00L402.34 53.00M402.34 53.00L527.04 125.00M527.04 125.00L388.48 205.00M527.04 149.00L388.48 229.00M527.04 125.00L527.04 149.00M388.48 205.00L388.48 229.00M388.48 205.00L180.63 85.00M388.48 229.00L180.63 109.00M180.63 85.00L180.63 109.00" />
+              <radialGradient id="sg-radial-gradient" r="220" gradientUnits="userSpaceOnUse" cx="278" cy="177">
+                <stop class="sg-glow-core" offset="0" />
+                <stop class="sg-glow-edge" offset="1" />
+              </radialGradient>
+            </defs>
+            <!-- Dashed isometric guide lines -->
+            <g class="hero-guide-lines" stroke-width="1" stroke-dasharray="4 2">
+              <path d="M-54.93 349.00L637.89 -51.00" />
+              <path d="M0.50 29.00L527.04 333.00" />
+              <path d="M42.07 5.00L568.61 309.00" />
+            </g>
+            <!-- Extruded side walls -->
+            <g class="hero-wall-fill">
+              <path d="M208.35 149.00L111.35 205.00L111.35 229.00L208.35 173.00Z" />
+              <path d="M374.62 245.00L236.06 325.00L236.06 349.00L374.62 269.00Z" />
+              <path d="M236.06 325.00L194.49 301.00L194.49 325.00L236.06 349.00Z" />
+              <path d="M291.48 245.00L249.92 221.00L249.92 245.00L291.48 269.00Z" />
+              <path d="M249.92 221.00L152.92 277.00L152.92 301.00L249.92 245.00Z" />
+              <path d="M152.92 277.00L28.21 205.00L28.21 229.00L152.92 301.00Z" />
+              <path d="M360.77 29.00L263.77 85.00L263.77 109.00L360.77 53.00Z" />
+              <path d="M443.90 125.00L402.34 101.00L402.34 125.00L443.90 149.00Z" />
+              <path d="M402.34 101.00L374.62 117.00L374.62 141.00L402.34 125.00Z" />
+              <path d="M374.62 117.00L333.05 93.00L333.05 117.00L374.62 141.00Z" />
+              <path d="M527.04 125.00L388.48 205.00L388.48 229.00L527.04 149.00Z" />
+              <path d="M388.48 205.00L180.63 85.00L180.63 109.00L388.48 229.00Z" />
+            </g>
+            <!-- Top faces: solid background base + diagonal hatch fill -->
+            <use href="#sg-face-fill" class="hero-top-bg" />
+            <use href="#sg-face-fill" fill="url(#sg-face-pattern)" />
+            <!-- Architectural wireframe + cursor-reactive spotlight stroke -->
+            <use href="#sg-stroke" stroke="var(--hero-stroke)" stroke-width="1" />
+            <use href="#sg-stroke" class="hero-glow-stroke" stroke="url(#sg-radial-gradient)" stroke-width="1.35" />
+            <!-- 30 deg Isometric Drafting Callout -->
+            <g class="hero-angle-callout" fill="none" stroke="currentColor" stroke-width="1" stroke-linejoin="round">
+              <path d="M402.34 53.00H502.34" />
+              <path d="M490.34 53.00A88 88 0 0 1 478.55 97.00" />
+              <path class="hero-top-bg" d="M0 0 8-3v6Z" transform="translate(490.34 53.00) rotate(90)" />
+              <path class="hero-top-bg" d="M0 0 8-3v6Z" transform="translate(478.55 97.00) rotate(-60)" />
+              <text class="hero-angle-label" x="508" y="80" stroke="none" font-size="12" text-anchor="middle"
+                dominant-baseline="central">30°</text>
+            </g>
+          </svg>
+        </figure>
 
-      <div class="contact-card">
-        <div class="contact-info">
-          <h3 class="contact-heading">Let's build together</h3>
-          <p class="contact-text">
-            Open to Oracle (OFSC, OIC, Siebel) consulting, enterprise integrations, and AI engineering collaborations.
+        <!-- Circular Black & White Hero Avatar Column (chanhdai.com pattern) -->
+        <div class="hero-avatar-col">
+          <div class="hero-avatar-wrap screen-line-top">
+            <div class="hero-avatar-circle">
+              <img src="./avatar.png" alt="Saikumar Gudelly" class="hero-avatar-img" width="160" height="160" />
+              <div class="hero-avatar-ring" aria-hidden="true"></div>
+              <!-- Ø160 left dimension mark on wide desktop -->
+              <div class="avatar-dimension" aria-hidden="true">
+                <span class="avatar-dim-ext avatar-dim-ext-t"></span>
+                <span class="avatar-dim-ext avatar-dim-ext-b"></span>
+                <div class="avatar-dim-line">
+                  <svg width="7" height="9" viewBox="0 0 7 9" fill="none" stroke="currentColor" stroke-width="1"
+                    stroke-linejoin="round">
+                    <path d="M3.5.5 6.5 8.5h-6Z" />
+                  </svg>
+                  <span class="avatar-dim-bar"></span>
+                  <span class="avatar-dim-val">Ø160</span>
+                  <span class="avatar-dim-bar"></span>
+                  <svg width="7" height="9" viewBox="0 0 7 9" fill="none" stroke="currentColor" stroke-width="1"
+                    stroke-linejoin="round" style="transform:scaleY(-1)">
+                    <path d="M3.5.5 6.5 8.5h-6Z" />
+                  </svg>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Identity Header -->
+        <div class="hero-info-col">
+          <div class="hero-name-bar">
+            <h1 class="hero-name">Saikumar Gudelly</h1>
+            <!-- Verified Badge SVG -->
+            <svg class="verified-badge" viewBox="0 0 24 24" fill="currentColor" aria-label="Verified" role="img">
+              <path
+                d="M24 12a4.454 4.454 0 0 0-2.564-3.91 4.437 4.437 0 0 0-.948-4.578 4.436 4.436 0 0 0-4.577-.948A4.44 4.44 0 0 0 12 0a4.423 4.423 0 0 0-3.9 2.564 4.434 4.434 0 0 0-2.43-.178 4.425 4.425 0 0 0-2.158 1.126 4.42 4.42 0 0 0-1.12 2.156 4.42 4.42 0 0 0 .183 2.421A4.456 4.456 0 0 0 0 12a4.465 4.465 0 0 0 2.576 3.91 4.433 4.433 0 0 0 .936 4.577 4.459 4.459 0 0 0 4.577.95A4.454 4.454 0 0 0 12 24a4.439 4.439 0 0 0 3.91-2.563 4.26 4.26 0 0 0 5.526-5.526A4.453 4.453 0 0 0 24 12Zm-13.709 4.917-4.38-4.378 1.652-1.663 2.646 2.646L15.83 7.4l1.72 1.591-7.258 7.926Z" />
+            </svg>
+          </div>
+          <div class="hero-subtitle-bar">
+            <p class="hero-subtitle">Oracle Techno-Functional Consultant &amp; AI Developer</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- CONTAINED DIAGONAL HATCH DIVIDER -->
+      <div class="stripe-divider" aria-hidden="true"></div>
+
+      <!-- OVERVIEW / IDENTITY MATRIX (WITH ICON-TILES & VERTICAL DASHED RAIL) -->
+      <section class="panel screen-line-top screen-line-bottom" aria-label="Overview">
+        <h2 class="sr-only">Overview</h2>
+        <div class="overview-wrap">
+          <div class="overview-dashed-rail" aria-hidden="true"></div>
+          <div class="overview-grid">
+            <!-- Role (spans 2 cols) -->
+            <div class="overview-item overview-span-2">
+              <div class="icon-tile" aria-hidden="true">
+                <svg fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                  viewBox="0 0 24 24">
+                  <path d="m18 16 4-4-4-4" />
+                  <path d="m6 8-4 4 4 4" />
+                  <path d="m14.5 4-5 16" />
+                </svg>
+              </div>
+              <p class="overview-text">Oracle OFSC &amp; Siebel Developer <span class="muted-at">@</span> <a
+                  href="#experience" class="overview-link">Infosys</a></p>
+            </div>
+
+            <!-- Location -->
+            <div class="overview-item">
+              <div class="icon-tile" aria-hidden="true">
+                <svg fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                  viewBox="0 0 24 24">
+                  <path
+                    d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0" />
+                  <circle cx="12" cy="10" r="3" />
+                </svg>
+              </div>
+              <p class="overview-text">Hyderabad, India</p>
+            </div>
+
+            <!-- Live IST Clock -->
+            <div class="overview-item">
+              <div class="icon-tile" aria-hidden="true">
+                <svg fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                  viewBox="0 0 24 24">
+                  <circle cx="12" cy="12" r="10" />
+                  <polyline points="12 6 12 12 16 14" />
+                </svg>
+              </div>
+              <p class="overview-text"><span id="live-ist-clock">--:--</span> <span class="muted-at">IST</span></p>
+            </div>
+
+            <!-- Email Copy -->
+            <div class="overview-item overview-copy-row">
+              <div class="icon-tile" aria-hidden="true">
+                <svg fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                  viewBox="0 0 24 24">
+                  <rect width="20" height="16" x="2" y="4" rx="2" />
+                  <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+                </svg>
+              </div>
+              <button type="button" id="copy-email-hero-btn" class="overview-copy-btn"
+                data-email="gudellysaikumar@gmail.com" title="Copy email address">
+                <span class="copy-email-label">gudellysaikumar@gmail.com</span>
+                <svg class="overview-copy-icon" width="13" height="13" viewBox="0 0 24 24" fill="none"
+                  stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                  aria-hidden="true">
+                  <rect width="14" height="14" x="8" y="8" rx="2" ry="2" />
+                  <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" />
+                </svg>
+              </button>
+            </div>
+
+            <!-- Resume Request -->
+            <div class="overview-item">
+              <div class="icon-tile" aria-hidden="true">
+                <svg fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                  viewBox="0 0 24 24">
+                  <path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z" />
+                  <path d="M14 2v4a2 2 0 0 0 2 2h4" />
+                  <path d="M10 9H8" />
+                  <path d="M16 13H8" />
+                  <path d="M16 17H8" />
+                </svg>
+              </div>
+              <p class="overview-text">
+                <a href="mailto:gudellysaikumar@gmail.com?subject=Resume%20Request" class="overview-link"
+                  title="Request Resume PDF via Email">Request Resume</a>
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Bio Cell -->
+        <div class="bio-cell screen-line-top">
+          <p class="bio-copy">
+            <strong>4+ years</strong> engineering enterprise Oracle integrations (<strong>OFSC</strong>,
+            <strong>OIC</strong>, <strong>Siebel CRM</strong>) across <strong>Infosys</strong> and <strong>TCS</strong>.
+            Outside enterprise consulting, I write <strong>Python</strong> &amp; <strong>JavaScript</strong> tooling for
+            autonomous AI agent protocols and workflow automation.
           </p>
         </div>
-        <div class="contact-actions">
-          <button type="button" id="copy-email-btn" class="btn-work" data-email="gudellysaikumar@gmail.com" title="Copy email address">
-            <svg width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z"/></svg>
-            <span id="copy-email-text">gudellysaikumar@gmail.com</span>
+
+        <!-- Social Links Row (chanhdai.com Square Monochrome Social Strip) -->
+        <div class="social-strip screen-line-top" aria-label="Social links">
+          <ul class="social-icon-list">
+            <li>
+              <a href="https://x.com/g_saikumar_" target="_blank" rel="noopener noreferrer" class="social-sq-btn"
+                title="X (@g_saikumar_)" aria-label="X (@g_saikumar_)" data-tooltip="X · @g_saikumar_">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path
+                    d="m22.991 23-8.533-12.612L22.42 1h-2.77l-6.422 7.575L8.105 1H1.123l8.225 12.158L1 23h2.77l6.81-8.03L16.015 23H23zM7.193 2.769l12.49 18.462h-2.76L4.43 2.769z"
+                    fill="currentColor" />
+                </svg>
+                <span class="sr-only">X</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://github.com/ishvyn" target="_blank" rel="noopener noreferrer" class="social-sq-btn"
+                title="GitHub (@ishvyn)" aria-label="GitHub (@ishvyn)" data-tooltip="GitHub · @ishvyn">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path
+                    d="M12 0C5.37 0 0 5.372 0 11.997 0 17.3 3.438 21.795 8.205 23.38c.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.725-4.042-1.609-4.042-1.609C4.422 17.77 3.633 17.4 3.633 17.4c-1.087-.744.084-.73.084-.73 1.205.085 1.838 1.237 1.838 1.237 1.07 1.834 2.809 1.304 3.495.997.108-.775.417-1.304.76-1.604-2.665-.3-5.466-1.332-5.466-5.929 0-1.31.465-2.38 1.235-3.219-.135-.303-.54-1.523.105-3.175 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.4 3-.405 1.02.006 2.04.138 3 .404 2.28-1.551 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.608-2.805 5.623-5.475 5.918.42.36.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.284 0 .315.21.69.825.57C20.565 21.79 24 17.291 24 11.997 24 5.372 18.627 0 12 0"
+                    fill="currentColor" />
+                </svg>
+                <span class="sr-only">GitHub</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://gitlab.com/saikumargudelly" target="_blank" rel="noopener noreferrer"
+                class="social-sq-btn" title="GitLab (@saikumargudelly)" aria-label="GitLab (@saikumargudelly)"
+                data-tooltip="GitLab · @saikumargudelly">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path
+                    d="M23.955 13.587l-1.342-4.135-2.664-8.189a.455.455 0 0 0-.867 0L16.418 9.45H7.582L4.919 1.263a.455.455 0 0 0-.867 0L1.388 9.452.045 13.587a.924.924 0 0 0 .331 1.023L12 23.054l11.624-8.443a.924.924 0 0 0 .331-1.024z"
+                    fill="currentColor" />
+                </svg>
+                <span class="sr-only">GitLab</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://www.linkedin.com/in/saikumar-gudelly/" target="_blank" rel="noopener noreferrer"
+                class="social-sq-btn" title="LinkedIn (saikumar-gudelly)" aria-label="LinkedIn (saikumar-gudelly)"
+                data-tooltip="LinkedIn · saikumar-gudelly">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path
+                    d="M22.274 0H1.728C.692 0 0 .685 0 1.715v20.569C0 23.316.864 24 1.727 24h20.546C23.31 24 24 23.315 24 22.285V1.716C24.001.684 23.31 0 22.274 0M7.08 20.4H3.454V8.915h3.625zM5.352 7.371c-1.209 0-2.07-.856-2.07-2.056s.863-2.059 2.07-2.059c1.21 0 2.073.859 2.073 2.059S6.388 7.37 5.352 7.37M20.548 20.4h-3.626v-5.485c0-1.371 0-3.087-1.9-3.087-1.898 0-2.073 1.372-2.073 2.916V20.4H9.325V8.915h3.454v1.541c.69-1.2 2.073-1.885 3.453-1.885 3.627 0 4.316 2.4 4.316 5.485z"
+                    fill="currentColor" />
+                </svg>
+                <span class="sr-only">LinkedIn</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- CONTAINED DIAGONAL HATCH DIVIDER -->
+      <div class="stripe-divider" aria-hidden="true"></div>
+
+      <!-- EXPERIENCE SECTION -->
+      <section id="experience" class="panel screen-line-top screen-line-bottom">
+        <header class="panel-header screen-line-bottom">
+          <h2 class="panel-title">
+            <a href="#experience">Experience</a><sup class="panel-sup">(3)</sup>
+          </h2>
+        </header>
+
+        <div class="experience-list">
+
+          <!-- Role 1: Infosys / AEP (Expanded by default) -->
+          <article class="exp-row open">
+            <button type="button" class="exp-toggle-btn" aria-expanded="true">
+              <div class="exp-left">
+                <div class="icon-tile" aria-hidden="true">
+                  <svg fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                    viewBox="0 0 24 24">
+                    <path d="M16 20V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16" />
+                    <rect width="20" height="14" x="2" y="6" rx="2" />
+                  </svg>
+                </div>
+                <div class="exp-title-col">
+                  <div class="exp-company-line">
+                    <h3 class="exp-company">Infosys</h3>
+                    <span class="exp-badge">American Electric Power</span>
+                    <span class="status-dot" title="Current role" aria-label="Current"></span>
+                  </div>
+                  <p class="exp-role">Oracle OFSC &amp; Siebel Developer</p>
+                </div>
+              </div>
+              <div class="exp-meta-col">
+                <span class="exp-date">Oct 2025 – Current</span>
+                <svg class="exp-chevron" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                  stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="m9 18 6-6-6-6" />
+                </svg>
+              </div>
+            </button>
+            <div class="exp-collapse-body">
+              <div class="exp-collapse-inner">
+                <ul class="exp-bullets">
+                  <li>Engineered custom Oracle Field Service Cloud (OFSC) plugins, custom actions, routing rules, and
+                    dispatch workflows.</li>
+                  <li>Built bidirectional data synchronization pipelines between OFSC and on-premise SIM databases using
+                    Oracle Integration Cloud (OIC).</li>
+                  <li>Implemented automated crew and employee synchronization from ARCOS to OFSC via OIC and Autonomous
+                    ATP Databases.</li>
+                </ul>
+              </div>
+            </div>
+          </article>
+
+          <!-- Role 2: TCS / Canon -->
+          <article class="exp-row">
+            <button type="button" class="exp-toggle-btn" aria-expanded="false">
+              <div class="exp-left">
+                <div class="icon-tile" aria-hidden="true">
+                  <svg fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                    viewBox="0 0 24 24">
+                    <path d="M6 22V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v18Z" />
+                    <path d="M6 12H4a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h2" />
+                    <path d="M18 9h2a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-2" />
+                    <path d="M10 6h4" />
+                    <path d="M10 10h4" />
+                    <path d="M10 14h4" />
+                    <path d="M10 18h4" />
+                  </svg>
+                </div>
+                <div class="exp-title-col">
+                  <div class="exp-company-line">
+                    <h3 class="exp-company">Tata Consultancy Services</h3>
+                    <span class="exp-badge">Canon Global</span>
+                  </div>
+                  <p class="exp-role">Siebel CRM Developer &amp; Support Engineer</p>
+                </div>
+              </div>
+              <div class="exp-meta-col">
+                <span class="exp-date">Feb 2022 – Aug 2025</span>
+                <svg class="exp-chevron" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                  stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="m9 18 6-6-6-6" />
+                </svg>
+              </div>
+            </button>
+            <div class="exp-collapse-body">
+              <div class="exp-collapse-inner">
+                <ul class="exp-bullets">
+                  <li>Customized Siebel CRM business objects, e-Script, workflows, and EAI integration adapters for
+                    Canon's worldwide teams.</li>
+                  <li>Developed spare-part ordering digital workflows using Oracle Visual Builder and enterprise
+                    SOAP/REST endpoints.</li>
+                  <li>Maintained 24×7 enterprise infrastructure with 99.9% uptime, resolving P1/P2 production incidents
+                    with zero client escalations.</li>
+                </ul>
+              </div>
+            </div>
+          </article>
+
+          <!-- Role 3: Open Source & AI Tooling -->
+          <article class="exp-row">
+            <button type="button" class="exp-toggle-btn" aria-expanded="false">
+              <div class="exp-left">
+                <div class="icon-tile" aria-hidden="true">
+                  <svg fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                    viewBox="0 0 24 24">
+                    <polyline points="4 17 10 11 4 5" />
+                    <line x1="12" x2="20" y1="19" y2="19" />
+                  </svg>
+                </div>
+                <div class="exp-title-col">
+                  <div class="exp-company-line">
+                    <h3 class="exp-company">Open Source &amp; AI Tooling</h3>
+                    <span class="exp-badge">Self-Directed</span>
+                    <span class="status-dot" title="Active" aria-label="Active"></span>
+                  </div>
+                  <p class="exp-role">Open Source Contributor &amp; AI Developer</p>
+                </div>
+              </div>
+              <div class="exp-meta-col">
+                <span class="exp-date">2023 Current</span>
+                <svg class="exp-chevron" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                  stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="m9 18 6-6-6-6" />
+                </svg>
+              </div>
+            </button>
+            <div class="exp-collapse-body">
+              <div class="exp-collapse-inner">
+                <ul class="exp-bullets">
+                  <li>Contributed to <strong>spotifast</strong> (Rust Spotify client), engineering cross-device playback
+                    state synchronization and cache reconciliation across Spotify Connect devices.</li>
+                  <li>Authored <strong>fastapi-a2a</strong>, a Python framework enabling Agent-to-Agent protocol
+                    communication between autonomous nodes.</li>
+                  <li>Developed <strong>repodar</strong>, a real-time GitHub ecosystem radar with sustainability scores
+                    and LLM analyst reports.</li>
+                  <li>Created <strong>chanakya-ai</strong>, an AI financial coach with personalized budgeting and
+                    emotional wealth tracking.</li>
+                </ul>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </section>
+
+      <!-- CONTAINED DIAGONAL HATCH DIVIDER -->
+      <div class="stripe-divider" aria-hidden="true"></div>
+
+      <!-- PROJECTS SECTION -->
+      <section id="projects" class="panel screen-line-top screen-line-bottom">
+        <header class="panel-header screen-line-bottom">
+          <h2 class="panel-title">
+            <a href="#projects">Projects</a><sup class="panel-sup">(8)</sup>
+          </h2>
+        </header>
+
+        <!-- Initial 4 Projects -->
+        <div class="projects-grid">
+
+          <!-- Project 1: Repodar -->
+          <article class="project-cell">
+            <div class="project-header">
+              <div class="project-header-top">
+                <div class="project-title-with-icon">
+                  <div class="icon-tile" aria-hidden="true">
+                    <svg fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                      stroke-linejoin="round" viewBox="0 0 24 24">
+                      <path d="M19.07 4.93A10 10 0 0 0 6.99 3.34" />
+                      <path d="M4 6h.01" />
+                      <path d="M2.29 9.62A10 10 0 1 0 21.31 8.35" />
+                      <path d="M16.24 7.76A6 6 0 1 0 8.23 16.67" />
+                      <path d="M12 18h.01" />
+                      <path d="M17.99 11.66A6 6 0 0 1 15.77 16.67" />
+                      <circle cx="12" cy="12" r="2" />
+                    </svg>
+                  </div>
+                  <h3 class="project-name">Repodar</h3>
+                </div>
+                <a href="https://repodar.vercel.app/landing" target="_blank" rel="noopener noreferrer"
+                  class="project-action-link" title="Open Live Demo">Live Demo ↗</a>
+              </div>
+              <span class="project-category">Product</span>
+            </div>
+            <p class="project-desc">
+              Real-time GitHub ecosystem intelligence platform tracking repository health, community growth velocity,
+              and AI-generated sustainability scores.
+            </p>
+            <div class="project-tech-stack">
+              <span class="tech-tag">Next.js</span>
+              <span class="tech-tag">FastAPI</span>
+              <span class="tech-tag">PostgreSQL</span>
+              <span class="tech-tag">Tailwind CSS</span>
+            </div>
+          </article>
+
+          <!-- Project 2: fastapi-a2a -->
+          <article class="project-cell">
+            <div class="project-header">
+              <div class="project-header-top">
+                <div class="project-title-with-icon">
+                  <div class="icon-tile" aria-hidden="true">
+                    <svg fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                      stroke-linejoin="round" viewBox="0 0 24 24">
+                      <path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z" />
+                    </svg>
+                  </div>
+                  <h3 class="project-name">fastapi-a2a</h3>
+                </div>
+                <a href="https://gitlab.com/saikumargudelly/fastapi-a2a" target="_blank" rel="noopener noreferrer"
+                  class="project-action-link" title="View fastapi-a2a Source on GitLab">Source ↗</a>
+              </div>
+              <span class="project-category">AI Protocol</span>
+            </div>
+            <p class="project-desc">
+              Zero-friction Python framework enabling Agent-to-Agent (A2A) protocol communication between autonomous
+              nodes with a single decorator.
+            </p>
+            <div class="project-tech-stack">
+              <span class="tech-tag">Python</span>
+              <span class="tech-tag">FastAPI</span>
+              <span class="tech-tag">AI Agents</span>
+              <span class="tech-tag">REST APIs</span>
+            </div>
+          </article>
+
+          <!-- Project 3: spotifast -->
+          <article class="project-cell">
+            <div class="project-header">
+              <div class="project-header-top">
+                <div class="project-title-with-icon">
+                  <div class="icon-tile" aria-hidden="true">
+                    <svg fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                      stroke-linejoin="round" viewBox="0 0 24 24">
+                      <circle cx="12" cy="12" r="10" />
+                      <circle cx="12" cy="12" r="2" />
+                    </svg>
+                  </div>
+                  <h3 class="project-name">spotifast</h3>
+                </div>
+                <a href="https://github.com/crmne/spotifast" target="_blank" rel="noopener noreferrer"
+                  class="project-action-link" title="View crmne/spotifast Source on GitHub">Source ↗</a>
+              </div>
+              <span class="project-category">Open Source · Contributor (Author: crmne)</span>
+            </div>
+            <p class="project-desc">
+              Contributed to <strong>crmne/spotifast</strong> — an ultra-lightweight, native Spotify desktop client
+              written in Rust (egui &amp; librespot). Engineered cross-device state synchronization and library cache
+              reconciliation with minimal memory overhead.
+            </p>
+            <div class="project-tech-stack">
+              <span class="tech-tag">Rust</span>
+              <span class="tech-tag">Spotify Connect</span>
+              <span class="tech-tag">Desktop GUI</span>
+              <span class="tech-tag">WebAudio</span>
+            </div>
+          </article>
+
+          <!-- Project 4: streamsurf_tv -->
+          <article class="project-cell">
+            <div class="project-header">
+              <div class="project-header-top">
+                <div class="project-title-with-icon">
+                  <div class="icon-tile" aria-hidden="true">
+                    <svg fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                      stroke-linejoin="round" viewBox="0 0 24 24">
+                      <rect width="20" height="15" x="2" y="7" rx="2" ry="2" />
+                      <polyline points="17 2 12 7 7 2" />
+                    </svg>
+                  </div>
+                  <h3 class="project-name">streamsurf_tv</h3>
+                </div>
+                <a href="https://gitlab.com/saikumargudelly/streamsurf_tv" target="_blank" rel="noopener noreferrer"
+                  class="project-action-link" title="View streamsurf_tv Source on GitLab">Source ↗</a>
+              </div>
+              <span class="project-category">Android TV</span>
+            </div>
+            <p class="project-desc">
+              Fast, private, remote-first web browser engineered from the ground up for Android TV &amp; Google TV with
+              built-in ad blocker and NextDNS integration.
+            </p>
+            <div class="project-tech-stack">
+              <span class="tech-tag">Kotlin</span>
+              <span class="tech-tag">Android TV</span>
+              <span class="tech-tag">NextDNS</span>
+              <span class="tech-tag">Ad-Blocker</span>
+            </div>
+          </article>
+
+        </div>
+
+        <!-- Expandable Additional 4 Projects -->
+        <div class="projects-more-container" id="projects-more-container">
+          <div class="projects-more-inner">
+
+            <!-- Project 5: OFSC Plugin Boilerplate -->
+            <article class="project-cell">
+              <div class="project-header">
+                <div class="project-header-top">
+                  <div class="project-title-with-icon">
+                    <div class="icon-tile" aria-hidden="true">
+                      <svg fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round" viewBox="0 0 24 24">
+                        <path d="M12 22v-5" />
+                        <path d="M9 8V2" />
+                        <path d="M15 8V2" />
+                        <path d="M18 8v5a4 4 0 0 1-4 4h-4a4 4 0 0 1-4-4V8Z" />
+                      </svg>
+                    </div>
+                    <h3 class="project-name">OFSC Plugin Boilerplate</h3>
+                  </div>
+                  <a href="https://gitlab.com/saikumargudelly/oracle-field-service-plugin-template" target="_blank"
+                    rel="noopener noreferrer" class="project-action-link"
+                    title="View OFSC Plugin Boilerplate Source on GitLab">Source ↗</a>
+                </div>
+                <span class="project-category">Enterprise</span>
+              </div>
+              <p class="project-desc">
+                Production boilerplate for Oracle Field Service HTML5 Plugins featuring parallel OAuth token caching for
+                ERP/CX/OIC, Oracle Redwood design, and barcode scanner integration.
+              </p>
+              <div class="project-tech-stack">
+                <span class="tech-tag">Oracle OFSC</span>
+                <span class="tech-tag">JavaScript</span>
+                <span class="tech-tag">Redwood UI</span>
+                <span class="tech-tag">OAuth 2.0</span>
+              </div>
+            </article>
+
+            <!-- Project 6: chanakya-ai (repo link omitted while GitHub repo is unavailable: https://github.com/saikumargudelly/chanakya-ai) -->
+            <article class="project-cell">
+              <div class="project-header">
+                <div class="project-header-top">
+                  <div class="project-title-with-icon">
+                    <div class="icon-tile" aria-hidden="true">
+                      <svg fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round" viewBox="0 0 24 24">
+                        <path
+                          d="M19 7V4a1 1 0 0 0-1-1H5a2 2 0 0 0 0 4h15a1 1 0 0 1 1 1v4h-3a2 2 0 0 0 0 4h3a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1" />
+                        <path d="M3 5v14a2 2 0 0 0 2 2h15a1 1 0 0 0 1-1v-4" />
+                      </svg>
+                    </div>
+                    <h3 class="project-name">chanakya-ai</h3>
+                  </div>
+                </div>
+                <span class="project-category">Fintech AI</span>
+              </div>
+              <p class="project-desc">
+                AI-powered financial wellness coach combining behavioral psychology with automated budgeting, wealth
+                intelligence, and conversational advice.
+              </p>
+              <div class="project-tech-stack">
+                <span class="tech-tag">Python</span>
+                <span class="tech-tag">OpenAI</span>
+                <span class="tech-tag">TypeScript</span>
+                <span class="tech-tag">Tailwind CSS</span>
+              </div>
+            </article>
+
+            <!-- Project 7: OFSC API Toolkit -->
+            <article class="project-cell">
+              <div class="project-header">
+                <div class="project-header-top">
+                  <div class="project-title-with-icon">
+                    <div class="icon-tile" aria-hidden="true">
+                      <svg fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round" viewBox="0 0 24 24">
+                        <path d="m7 8-4 4 4 4" />
+                        <path d="m17 8 4 4-4 4" />
+                        <path d="m14 4-4 16" />
+                      </svg>
+                    </div>
+                    <h3 class="project-name">OFSC REST API Toolkit</h3>
+                  </div>
+                  <a href="https://gitlab.com/saikumargudelly/ofsc-api-postman-collection" target="_blank"
+                    rel="noopener noreferrer" class="project-action-link"
+                    title="View OFSC REST API Toolkit Source on GitLab">Source ↗</a>
+                </div>
+                <span class="project-category">Oracle Cloud</span>
+              </div>
+              <p class="project-desc">
+                Production-grade Postman collection spanning 253 endpoints with 100% coverage of Oracle Field Service
+                Cloud API and automated OAuth token caching.
+              </p>
+              <div class="project-tech-stack">
+                <span class="tech-tag">Oracle OFSC</span>
+                <span class="tech-tag">Postman</span>
+                <span class="tech-tag">REST APIs</span>
+                <span class="tech-tag">Automation</span>
+              </div>
+            </article>
+
+            <!-- Project 8: Oracle Fusion Cloud API Suite -->
+            <article class="project-cell">
+              <div class="project-header">
+                <div class="project-header-top">
+                  <div class="project-title-with-icon">
+                    <div class="icon-tile" aria-hidden="true">
+                      <svg fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round" viewBox="0 0 24 24">
+                        <path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z" />
+                      </svg>
+                    </div>
+                    <h3 class="project-name">Oracle Fusion Cloud API Suite</h3>
+                  </div>
+                  <a href="https://gitlab.com/saikumargudelly/oracle-fusion-rest-api-collection" target="_blank"
+                    rel="noopener noreferrer" class="project-action-link"
+                    title="View Oracle Fusion Cloud API Suite Source on GitLab">Source ↗</a>
+                </div>
+                <span class="project-category">Cloud ERP</span>
+              </div>
+              <p class="project-desc">
+                Comprehensive Postman API collection for Oracle Fusion Cloud Applications Common Features (Release 26C)
+                spanning Cloud ERP, SCM, and HCM integrations.
+              </p>
+              <div class="project-tech-stack">
+                <span class="tech-tag">Oracle Fusion</span>
+                <span class="tech-tag">Cloud ERP</span>
+                <span class="tech-tag">Postman</span>
+                <span class="tech-tag">REST APIs</span>
+              </div>
+            </article>
+
+          </div>
+        </div>
+
+        <!-- See More Footer Cell -->
+        <div class="projects-footer-cell">
+          <button type="button" class="btn-secondary" id="projects-see-more-btn" aria-expanded="false"
+            aria-controls="projects-more-container">
+            <span id="projects-see-more-text">See more (4)</span>
+            <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"
+              aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="m6 9 6 6 6-6" />
+            </svg>
           </button>
-          <a href="mailto:gudellysaikumar@gmail.com?subject=Work%20Enquiry%20-%20Oracle%20%26%20AI" class="btn-resume" title="Open email client">
-            <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
-            <span>Send Email</span>
-          </a>
-          <a href="https://linkedin.com/in/saikumar-gudelly" target="_blank" rel="noopener noreferrer" class="btn-resume" title="Connect on LinkedIn">
-            <svg width="15" height="15" fill="currentColor" viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
-            <span>LinkedIn</span>
-          </a>
+        </div>
+      </section>
+
+      <!-- CONTAINED DIAGONAL HATCH DIVIDER -->
+      <div class="stripe-divider" aria-hidden="true"></div>
+
+      <!-- TECH STACK (SKILLS) SECTION WITH DASHED VERTICAL RAIL & BRAND SVGs -->
+      <section id="skills" class="panel screen-line-top screen-line-bottom">
+        <header class="panel-header screen-line-bottom">
+          <h2 class="panel-title">
+            <a href="#skills">Stack</a><sup class="panel-sup">(5)</sup>
+          </h2>
+        </header>
+
+        <div class="skills-list">
+          <div class="skills-dashed-rail" aria-hidden="true"></div>
+
+          <!-- 01 Languages -->
+          <div class="skill-row">
+            <div class="skill-label-col">
+              <span class="skill-index">01</span>
+              <span class="skill-category">Languages</span>
+            </div>
+            <ul class="skill-tags">
+              <li class="skill-tag">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path
+                    d="M14.31.18l.9.2.73.26.59.3.45.32.34.34.25.34.16.33.1.3.04.26.02.2-.01.13V8.5l-.05.63-.13.55-.21.46-.26.38-.3.31-.33.25-.35.19-.35.14-.33.1-.3.07-.26.04-.21.02H8.83l-.69.05-.59.14-.5.22-.41.27-.33.32-.27.35-.2.36-.15.37-.1.35-.07.32-.04.27-.02.21v3.06H3.23l-.21-.03-.28-.07-.32-.12-.35-.18-.36-.26-.36-.36-.35-.46-.32-.59-.28-.73-.21-.88-.14-1.05L0 11.97l.06-1.22.16-1.04.24-.87.32-.71.36-.57.4-.44.42-.33.42-.24.4-.16.36-.1.32-.05.24-.01h.16l.06.01h8.16v-.83H6.24l-.01-2.75-.02-.37.05-.34.11-.31.17-.28.25-.26.31-.23.38-.2.44-.18.51-.15.58-.12.64-.1.71-.06.77-.04.84-.02 1.27.05 1.07.13zm-6.3 1.98l-.23.33-.08.41.08.41.23.34.33.22.41.09.41-.09.33-.22.23-.34.08-.41-.08-.41-.23-.33-.33-.22-.41-.09-.41.09-.33.22zM21.1 6.11l.28.06.32.12.35.18.36.27.36.35.35.47.32.59.28.73.21.88.14 1.04.05 1.23-.06 1.23-.16 1.04-.24.86-.32.71-.36.57-.4.45-.42.33-.42.24-.4.16-.36.09-.32.05-.24.02-.16-.01h-8.22v.82h5.84l.01 2.76.02.36-.05.34-.11.31-.17.29-.25.25-.31.24-.38.2-.44.17-.51.15-.58.13-.64.09-.71.07-.77.04-.84.01-1.27-.04-1.07-.14-.9-.2-.73-.25-.59-.3-.45-.33-.34-.34-.25-.34-.16-.33-.1-.3-.04-.25-.02-.2.01-.13v-5.34l.05-.64.13-.54.21-.46.26-.38.3-.32.33-.24.35-.2.35-.14.33-.1.3-.06.26-.04.21-.02.13-.01h5.84l.69-.05.59-.14.5-.21.41-.28.33-.32.27-.35.2-.36.15-.36.1-.35.07-.32.04-.28.02-.21V6.07h2.09l.14.01.21.03zm-6.47 14.25l-.23.33-.08.41.08.41.23.33.33.23.41.08.41-.08.33-.23.23-.33.08-.41-.08-.41-.23-.33-.33-.23-.41-.08-.41.08-.33.23z" />
+                </svg>
+                <span>Python</span>
+              </li>
+              <li class="skill-tag">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path
+                    d="M0 0h24v24H0V0zm22.034 18.276c-.175-1.095-.888-2.015-3.003-2.873-.736-.345-1.554-.585-1.797-1.14-.091-.33-.105-.51-.046-.705.15-.646.915-.84 1.515-.66.39.12.75.42.976.9 1.034-.676 1.034-.676 1.755-1.125-.27-.42-.404-.601-.586-.78-.63-.705-1.469-1.065-2.834-1.034l-.705.089c-.676.165-1.32.525-1.71 1.005-1.14 1.291-.811 3.541.569 4.471 1.365 1.02 3.361 1.244 3.616 2.205.24 1.17-.87 1.545-1.966 1.41-.811-.18-1.26-.586-1.755-1.336l-1.83 1.051c.21.48.45.689.81 1.109 1.74 1.756 6.09 1.666 6.871-1.004.029-.09.24-.705.074-1.65l.046.067zm-8.983-7.245h-2.248c0 1.938-.009 3.864-.009 5.805 0 1.232.063 2.363-.138 2.711-.33.689-1.18.601-1.566.48-.396-.196-.597-.466-.83-.855-.063-.105-.11-.196-.127-.196l-1.825 1.125c.305.63.75 1.172 1.324 1.517.855.51 2.004.675 3.207.405.783-.226 1.458-.691 1.811-1.411.51-.93.402-2.07.397-3.346.012-2.054 0-4.109 0-6.179l.004-.056z" />
+                </svg>
+                <span>JavaScript</span>
+              </li>
+              <li class="skill-tag">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path
+                    d="M1.125 0C.502 0 0 .502 0 1.125v21.75C0 23.498.502 24 1.125 24h21.75c.623 0 1.125-.502 1.125-1.125V1.125C24 .502 23.498 0 22.875 0zm17.363 9.75c.612 0 1.154.037 1.627.111a6.38 6.38 0 0 1 1.306.34v2.458a3.95 3.95 0 0 0-.643-.361 5.093 5.093 0 0 0-.717-.26 5.453 5.453 0 0 0-1.426-.2c-.3 0-.573.028-.819.086a2.1 2.1 0 0 0-.623.242c-.17.104-.3.229-.393.374a.888.888 0 0 0-.14.49c0 .196.053.373.156.529.104.156.252.304.443.444s.423.276.696.41c.273.135.582.274.926.416.47.197.892.407 1.266.628.374.222.695.473.963.753.268.279.472.598.614.957.142.359.214.776.214 1.253 0 .657-.125 1.21-.373 1.656a3.033 3.033 0 0 1-1.012 1.085 4.38 4.38 0 0 1-1.487.596c-.566.12-1.163.18-1.79.18a9.916 9.916 0 0 1-1.84-.164 5.544 5.544 0 0 1-1.512-.493v-2.63a5.033 5.033 0 0 0 3.237 1.2c.333 0 .624-.03.872-.09.249-.06.456-.144.623-.25.166-.108.29-.234.373-.38a1.023 1.023 0 0 0-.074-1.089 2.12 2.12 0 0 0-.537-.5 5.597 5.597 0 0 0-.807-.444 27.72 27.72 0 0 0-1.007-.436c-.918-.383-1.602-.852-2.053-1.405-.45-.553-.676-1.222-.676-2.005 0-.614.123-1.141.369-1.582.246-.441.58-.804 1.004-1.089a4.494 4.494 0 0 1 1.47-.629 7.536 7.536 0 0 1 1.77-.201zm-15.113.188h9.563v2.166H9.506v9.646H6.789v-9.646H3.375z" />
+                </svg>
+                <span>TypeScript</span>
+              </li>
+              <li class="skill-tag">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <ellipse cx="12" cy="5" rx="9" ry="3" />
+                  <path d="M3 5v14a9 3 0 0 0 18 0V5" />
+                  <path d="M3 12a9 3 0 0 0 18 0" />
+                </svg>
+                <span>SQL</span>
+              </li>
+              <li class="skill-tag">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="16 18 22 12 16 6" />
+                  <polyline points="8 6 2 12 8 18" />
+                </svg>
+                <span>Siebel eScript</span>
+              </li>
+            </ul>
+          </div>
+
+          <!-- 02 Enterprise -->
+          <div class="skill-row">
+            <div class="skill-label-col">
+              <span class="skill-index">02</span>
+              <span class="skill-category">Enterprise</span>
+            </div>
+            <ul class="skill-tags">
+              <li class="skill-tag">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10" />
+                  <path d="m9 12 2 2 4-4" />
+                </svg>
+                <span>Oracle OFSC</span>
+              </li>
+              <li class="skill-tag">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <circle cx="18" cy="18" r="3" />
+                  <circle cx="6" cy="6" r="3" />
+                  <path d="M6 21V9a9 9 0 0 0 9 9" />
+                </svg>
+                <span>Oracle OIC</span>
+              </li>
+              <li class="skill-tag">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <polygon points="12 2 2 7 12 12 22 7 12 2" />
+                  <polyline points="2 17 12 22 22 17" />
+                  <polyline points="2 12 12 17 22 12" />
+                </svg>
+                <span>Siebel CRM</span>
+              </li>
+              <li class="skill-tag">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <rect width="18" height="18" x="3" y="3" rx="2" />
+                  <path d="M3 9h18" />
+                  <path d="M9 21V9" />
+                </svg>
+                <span>Oracle Visual Builder</span>
+              </li>
+            </ul>
+          </div>
+
+          <!-- 03 Backend -->
+          <div class="skill-row">
+            <div class="skill-label-col">
+              <span class="skill-index">03</span>
+              <span class="skill-category">Backend</span>
+            </div>
+            <ul class="skill-tags">
+              <li class="skill-tag">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path
+                    d="M12 0C5.375 0 0 5.375 0 12c0 6.627 5.375 12 12 12 6.626 0 12-5.373 12-12 0-6.625-5.373-12-12-12zm-.624 21.62v-7.528H7.19L13.203 2.38v7.528h4.029L11.376 21.62z" />
+                </svg>
+                <span>FastAPI</span>
+              </li>
+              <li class="skill-tag">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path
+                    d="M11.998 24c-.321 0-.641-.084-.922-.247l-2.936-1.737c-.438-.245-.224-.332-.08-.383.585-.203.703-.25 1.328-.604.065-.037.151-.023.218.017l2.256 1.339c.082.045.197.045.272 0l8.795-5.076c.082-.047.134-.141.134-.238V6.921c0-.099-.053-.192-.137-.242l-8.791-5.072c-.081-.047-.189-.047-.271 0L3.075 6.68C2.99 6.729 2.936 6.825 2.936 6.921v10.15c0 .097.054.189.139.235l2.409 1.392c1.307.654 2.108-.116 2.108-.89V7.787c0-.142.114-.253.256-.253h1.115c.139 0 .255.112.255.253v10.021c0 1.745-.95 2.745-2.604 2.745-.508 0-.909 0-2.026-.551L2.28 18.675c-.57-.329-.922-.945-.922-1.604V6.921c0-.659.353-1.275.922-1.603l8.795-5.082c.557-.315 1.296-.315 1.848 0l8.794 5.082c.57.329.924.944.924 1.603v10.15c0 .659-.354 1.273-.924 1.604l-8.794 5.078c-.28.163-.599.247-.925.247z" />
+                </svg>
+                <span>Node.js</span>
+              </li>
+              <li class="skill-tag">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path
+                    d="M23.5594 14.7228a.5269.5269 0 0 0-.0563-.1191c-.139-.2632-.4768-.3418-1.0074-.2321-1.6533.3411-2.2935.1312-2.5256-.0191 1.342-2.0482 2.445-4.522 3.0411-6.8297.2714-1.0507.7982-3.5237.1222-4.7316a1.5641 1.5641 0 0 0-.1509-.235C21.6931.9086 19.8007.0248 17.5099.0005c-1.4947-.0158-2.7705.3461-3.1161.4794a9.449 9.449 0 0 0-.5159-.0816 8.044 8.044 0 0 0-1.3114-.1278c-1.1822-.0184-2.2038.2642-3.0498.8406-.8573-.3211-4.7888-1.645-7.2219.0788C.9359 2.1526.3086 3.8733.4302 6.3043c.0409.818.5069 3.334 1.2423 5.7436.4598 1.5065.9387 2.7019 1.4334 3.582.553.9942 1.1259 1.5933 1.7143 1.7895.4474.1491 1.1327.1441 1.8581-.7279.8012-.9635 1.5903-1.8258 1.9446-2.2069.4351.2355.9064.3625 1.39.3772a.0569.0569 0 0 0 .0004.0041 11.0312 11.0312 0 0 0-.2472.3054c-.3389.4302-.4094.5197-1.5002.7443-.3102.064-1.1344.2339-1.1464.8115-.0025.1224.0329.2309.0919.3268.2269.4231.9216.6097 1.015.6331 1.3345.3335 2.5044.092 3.3714-.6787-.017 2.231.0775 4.4174.3454 5.0874.2212.5529.7618 1.9045 2.4692 1.9043.2505 0 .5263-.0291.8296-.0941 1.7819-.3821 2.5557-1.1696 2.855-2.9059.1503-.8707.4016-2.8753.5388-4.1012.0169-.0703.0357-.1207.057-.1362.0007-.0005.0697-.0471.4272.0307a.3673.3673 0 0 0 .0443.0068l.2539.0223.0149.001c.8468.0384 1.9114-.1426 2.5312-.4308.6438-.2988 1.8057-1.0323 1.5951-1.6698z" />
+                </svg>
+                <span>PostgreSQL</span>
+              </li>
+              <li class="skill-tag">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round" aria-hidden="true">
+                  <path d="M12 2v4" />
+                  <path d="m16.2 7.8 2.9-2.9" />
+                  <path d="M18 12h4" />
+                  <path d="m16.2 16.2 2.9 2.9" />
+                  <path d="M12 18v4" />
+                  <path d="m4.9 19.1 2.9-2.9" />
+                  <path d="M2 12h4" />
+                  <path d="m4.9 4.9 2.9 2.9" />
+                </svg>
+                <span>Redis</span>
+              </li>
+              <li class="skill-tag">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round" aria-hidden="true">
+                  <path d="M12 8V4H8" />
+                  <rect width="16" height="12" x="4" y="8" rx="2" />
+                  <path d="M2 14h2" />
+                  <path d="M20 14h2" />
+                  <path d="M15 13v2" />
+                  <path d="M9 13v2" />
+                </svg>
+                <span>AI Agents (A2A)</span>
+              </li>
+            </ul>
+          </div>
+
+          <!-- 04 Frontend -->
+          <div class="skill-row">
+            <div class="skill-label-col">
+              <span class="skill-index">04</span>
+              <span class="skill-category">Frontend</span>
+            </div>
+            <ul class="skill-tags">
+              <li class="skill-tag">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path
+                    d="M18.665 21.978C16.758 23.255 14.465 24 12 24 5.377 24 0 18.623 0 12S5.377 0 12 0s12 5.377 12 12c0 3.583-1.574 6.801-4.067 9.001L9.219 7.2H7.2v9.596h1.615V9.251l9.85 12.727Zm-3.332-8.533 1.6 2.061V7.2h-1.6v6.245Z" />
+                </svg>
+                <span>Next.js</span>
+              </li>
+              <li class="skill-tag">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path
+                    d="M14.23 12.004a2.236 2.236 0 0 1-2.235 2.236 2.236 2.236 0 0 1-2.236-2.236 2.236 2.236 0 0 1 2.235-2.236 2.236 2.236 0 0 1 2.236 2.236zm2.648-10.69c-1.346 0-3.107.96-4.888 2.622-1.78-1.653-3.542-2.602-4.887-2.602-.41 0-.783.093-1.106.278-1.375.793-1.683 3.264-.973 6.365C1.98 8.917 0 10.42 0 12.004c0 1.59 1.99 3.097 5.043 4.03-.704 3.113-.39 5.588.988 6.38.32.187.69.275 1.102.275 1.345 0 3.107-.96 4.888-2.624 1.78 1.654 3.542 2.603 4.887 2.603.41 0 .783-.09 1.106-.275 1.374-.792 1.683-3.263.973-6.365C22.02 15.096 24 13.59 24 12.004c0-1.59-1.99-3.097-5.043-4.032.704-3.11.39-5.587-.988-6.38-.318-.184-.688-.277-1.092-.278z" />
+                </svg>
+                <span>React</span>
+              </li>
+              <li class="skill-tag">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path
+                    d="M12.001 4.8c-3.2 0-5.2 1.6-6 4.8 1.2-1.6 2.6-2.2 4.2-1.8.913.228 1.565.89 2.288 1.624C13.666 10.618 15.027 12 18.001 12c3.2 0 5.2-1.6 6-4.8-1.2 1.6-2.6 2.2-4.2 1.8-.913-.228-1.565-.89-2.288-1.624C16.337 6.182 14.976 4.8 12.001 4.8zm-6 7.2c-3.2 0-5.2 1.6-6 4.8 1.2-1.6 2.6-2.2 4.2-1.8.913.228 1.565.89 2.288 1.624 1.177 1.194 2.538 2.576 5.512 2.576 3.2 0 5.2-1.6 6-4.8-1.2 1.6-2.6 2.2-4.2 1.8-.913-.228-1.565-.89-2.288-1.624C10.337 13.382 8.976 12 6.001 12z" />
+                </svg>
+                <span>Tailwind CSS</span>
+              </li>
+            </ul>
+          </div>
+
+          <!-- 05 Workflow & AI -->
+          <div class="skill-row">
+            <div class="skill-label-col">
+              <span class="skill-index">05</span>
+              <span class="skill-category">Workflow &amp; AI</span>
+            </div>
+            <ul class="skill-tags">
+              <li>
+                <a href="https://claude.ai/" target="_blank" rel="noopener noreferrer" class="skill-tag skill-tag-link"
+                  title="Claude">
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path
+                      d="m4.714 15.955 4.717-2.647.079-.23-.079-.128h-.23l-.79-.048-2.696-.073-2.337-.097-2.266-.122-.571-.121-.534-.704.054-.353.479-.321.686.06 1.518.104 2.277.158 1.652.097 2.447.255h.389l.055-.158-.134-.097-.103-.097-2.356-1.598-2.55-1.688-1.335-.972-.723-.491-.364-.462-.158-1.008.656-.723.881.06.224.061.893.686 1.906 1.476 2.49 1.834.364.303.146-.103.018-.073-.164-.273-1.354-2.447-1.445-2.489-.644-1.032-.17-.619a2.968 2.968 0 0 1-.103-.729L6.283.134 6.696 0l.996.134.419.364.619 1.415 1.002 2.229 1.555 3.03.455.899.243.832.091.255h.158V9.01l.128-1.706.236-2.095.231-2.696.079-.759.376-.911.747-.492.583.28.479.686-.067.444-.285 1.851-.559 2.903-.364 1.943h.213l.242-.243.984-1.305 1.652-2.064.728-.82.851-.905.546-.431h1.032l.759 1.13-.34 1.166-1.063 1.347-.88 1.142-1.263 1.7-.79 1.36.073.11.188-.018 2.853-.608 1.543-.279 1.839-.316.832.389.091.395-.328.807-1.967.486-2.307.462-3.436.813-.043.03.049.061 1.548.146.662.036h1.622l3.017.225.79.522.473.638-.079.485-1.215.62-1.639-.389-3.825-.911-1.311-.328h-.182v.11l1.093 1.068 2.004 1.81 2.507 2.331.128.577-.322.456-.34-.049-2.205-1.658-.85-.747-1.924-1.622h-.128v.17l.443.65 2.344 3.521.121 1.081-.17.352-.607.213-.668-.122-1.372-1.924-1.414-2.167-1.142-1.943-.14.079-.674 7.254-.316.37-.728.28-.608-.462-.322-.747.322-1.475.389-1.924.315-1.53.286-1.9.17-.632-.012-.042-.14.018-1.433 1.967-2.18 2.945-1.724 1.845-.413.164-.717-.37.067-.662.401-.589 2.386-3.036 1.439-1.882.929-1.087-.006-.158h-.055l-6.318 4.101-1.123.146-.486-.455.06-.747.231-.243 1.906-1.311z" />
+                  </svg>
+                  <span>Claude</span>
+                </a>
+              </li>
+              <li>
+                <a href="https://cursor.com/" target="_blank" rel="noopener noreferrer" class="skill-tag skill-tag-link"
+                  title="Cursor">
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path
+                      d="M11.925 24c.342 0 .683-.088.993-.263l9.28-5.239A1.99 1.99 0 0 0 23.208 16.77V7.23a1.99 1.99 0 0 0-1.01-1.728l-9.28-5.24a2.01 2.01 0 0 0-1.986 0l-9.28 5.24A1.99 1.99 0 0 0 .642 7.23v9.54a1.99 1.99 0 0 0 1.01 1.728l9.28 5.239c.31.175.651.263.993.263zm0-2.08-8.28-4.674a.35.35 0 0 1-.178-.304V8.058l8.458 4.775v9.087zm.075-10.753L3.72 6.493a.35.35 0 0 1 .027-.02l8.178-4.617a.35.35 0 0 1 .35 0l8.178 4.617c.01.006.018.013.027.02L12 11.167zm8.533-3.109v8.884a.35.35 0 0 1-.178.304l-8.28 4.674V12.833l8.458-4.775z" />
+                  </svg>
+                  <span>Cursor</span>
+                </a>
+              </li>
+              <li>
+                <a href="https://gemini.google.com/" target="_blank" rel="noopener noreferrer"
+                  class="skill-tag skill-tag-link" title="Gemini">
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path
+                      d="M12 0C12 6.627 17.373 12 24 12c-6.627 0-12 5.373-12 12 0-6.627-5.373-12-12-12 6.627 0 12-5.373 12-12Z" />
+                  </svg>
+                  <span>Gemini</span>
+                </a>
+              </li>
+              <li>
+                <a href="https://chatgpt.com/" target="_blank" rel="noopener noreferrer"
+                  class="skill-tag skill-tag-link" title="ChatGPT">
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path
+                      d="M22.2819 9.8211a5.9847 5.9847 0 0 0-.5157-4.9108 6.0462 6.0462 0 0 0-6.5098-2.9A6.0651 6.0651 0 0 0 4.9807 4.1818a5.9847 5.9847 0 0 0-3.9977 2.9 6.0462 6.0462 0 0 0 .7427 7.0966 5.98 5.98 0 0 0 .511 4.9107 6.051 6.051 0 0 0 6.5146 2.9001A5.9847 5.9847 0 0 0 13.2599 24a6.0557 6.0557 0 0 0 5.7718-4.2058 5.9894 5.9894 0 0 0 3.9977-2.9001 6.0557 6.0557 0 0 0-.7475-7.0729zm-9.022 12.6081a4.4755 4.4755 0 0 1-2.8764-1.0408l.1419-.0804 4.7783-2.7582a.7948.7948 0 0 0 .3927-.6813v-6.7369l2.02 1.1686a.071.071 0 0 1 .038.052v5.5826a4.504 4.504 0 0 1-4.4945 4.4944zm-9.6607-4.1254a4.4708 4.4708 0 0 1-.5346-3.0137l.142.0852 4.783 2.7582a.7712.7712 0 0 0 .7806 0l5.8428-3.3685v2.3324a.0804.0804 0 0 1-.0332.0615L9.74 19.9502a4.4992 4.4992 0 0 1-6.1408-1.6464zM2.3408 7.8956a4.485 4.485 0 0 1 2.3655-1.9728V11.6a.7664.7664 0 0 0 .3879.6765l5.8144 3.3543-2.0201 1.1685a.0757.0757 0 0 1-.071 0l-4.8303-2.7865A4.504 4.504 0 0 1 2.3408 7.8956zm16.5963 3.8558L13.1038 8.364 15.1192 7.2a.0757.0757 0 0 1 .071 0l4.8303 2.7913a4.4944 4.4944 0 0 1-.6765 8.1042v-5.6772a.79.79 0 0 0-.407-.667zm2.0107-3.0231l-.142-.0852-4.7735-2.7818a.7759.7759 0 0 0-.7854 0L9.409 9.2297V6.8974a.0662.0662 0 0 1 .0284-.0615l4.8303-2.7866a4.4992 4.4992 0 0 1 6.6802 4.66zM8.3065 12.863l-2.02-1.1638a.0804.0804 0 0 1-.038-.0567V6.0742a4.4992 4.4992 0 0 1 7.3757-3.4537l-.142.0805L8.704 5.459a.7948.7948 0 0 0-.3927.6813zm1.0976-2.3654 2.602-1.4998 2.6069 1.4998v2.9994l-2.5974 1.4997-2.6067-1.4997Z" />
+                  </svg>
+                  <span>ChatGPT</span>
+                </a>
+              </li>
+              <li>
+                <a href="https://git-scm.com/" target="_blank" rel="noopener noreferrer"
+                  class="skill-tag skill-tag-link" title="Git">
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path
+                      d="M23.546 10.93L13.067.452c-.604-.603-1.582-.603-2.188 0L8.708 2.627l2.76 2.76c.645-.215 1.379-.07 1.889.441.516.515.658 1.258.438 1.9l2.658 2.66c.645-.223 1.387-.078 1.9.435.721.72.721 1.884 0 2.604-.719.719-1.881.719-2.6 0-.539-.541-.674-1.292-.44-1.938l-2.65-2.652-5.908 5.91c-.603.602-.603 1.582 0 2.186l10.478 10.48c.604.603 1.582.603 2.188 0l10.478-10.48c.603-.603.603-1.582 0-2.187z" />
+                  </svg>
+                  <span>Git</span>
+                </a>
+              </li>
+              <li>
+                <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="skill-tag skill-tag-link"
+                  title="GitHub">
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path
+                      d="M12 0C5.37 0 0 5.372 0 11.997 0 17.3 3.438 21.795 8.205 23.38c.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.725-4.042-1.609-4.042-1.609C4.422 17.77 3.633 17.4 3.633 17.4c-1.087-.744.084-.73.084-.73 1.205.085 1.838 1.237 1.838 1.237 1.07 1.834 2.809 1.304 3.495.997.108-.775.417-1.304.76-1.604-2.665-.3-5.466-1.332-5.466-5.929 0-1.31.465-2.38 1.235-3.219-.135-.303-.54-1.523.105-3.175 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.4 3-.405 1.02.006 2.04.138 3 .404 2.28-1.551 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.608-2.805 5.623-5.475 5.918.42.36.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.284 0 .315.21.69.825.57C20.565 21.79 24 17.291 24 11.997 24 5.372 18.627 0 12 0" />
+                  </svg>
+                  <span>GitHub</span>
+                </a>
+              </li>
+              <li>
+                <a href="https://www.docker.com/" target="_blank" rel="noopener noreferrer"
+                  class="skill-tag skill-tag-link" title="Docker">
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path
+                      d="M13.983 11.078h2.119a.186.186 0 00.186-.185V9.006a.186.186 0 00-.186-.186h-2.119a.185.185 0 00-.185.185v1.888c0 .102.083.185.185.185m-2.954-5.43h2.118a.186.186 0 00.186-.186V3.574a.186.186 0 00-.186-.185h-2.118a.185.185 0 00-.185.185v1.888c0 .102.082.185.185.185m0 2.716h2.118a.187.187 0 00.186-.186V6.29a.186.186 0 00-.186-.185h-2.118a.185.185 0 00-.185.185v1.887c0 .102.082.186.185.186m-2.93 0h2.12a.186.186 0 00.184-.186V6.29a.185.185 0 00-.185-.185H8.1a.185.185 0 00-.185.185v1.887c0 .102.083.186.185.186m-2.964 0h2.119a.186.186 0 00.185-.186V6.29a.185.185 0 00-.185-.185H5.136a.186.186 0 00-.186.185v1.887c0 .102.084.186.186.186m5.893 2.715h2.118a.186.186 0 00.186-.185V9.006a.186.186 0 00-.186-.186h-2.118a.185.185 0 00-.185.185v1.888c0 .102.082.185.185.185m-2.93 0h2.12a.185.185 0 00.184-.185V9.006a.185.185 0 00-.184-.186H8.1a.185.185 0 00-.185.185v1.888c0 .102.083.185.185.185m-2.964 0h2.119a.185.185 0 00.185-.185V9.006a.185.185 0 00-.185-.186H5.136a.186.186 0 00-.186.185v1.888c0 .102.084.185.186.185m-2.928 0h2.119a.185.185 0 00.185-.185V9.006a.185.185 0 00-.185-.186H2.208a.186.186 0 00-.186.185v1.888c0 .102.084.185.186.185m21.758 1.48c-.624-.37-1.782-.47-2.736-.312-.13-.88-.707-1.63-1.64-2.128-.2-.107-.417-.197-.648-.266l-.28-.083a.475.475 0 00-.594.332l-.128.455c-.147.525-.04 1.08.283 1.517l.07.094a4.912 4.912 0 00-1.826 1.092H.732a.732.732 0 00-.732.733c0 1.25.26 2.47.766 3.593.774 1.72 2.054 3.09 3.697 3.96 1.743.924 3.737 1.408 5.766 1.402 6.55 0 11.96-4.52 13.53-10.742a7.35 7.35 0 00.418-.175.733.733 0 00.34-.416.736.736 0 00-.166-.53z" />
+                  </svg>
+                  <span>Docker</span>
+                </a>
+              </li>
+              <li>
+                <a href="https://vercel.com/" target="_blank" rel="noopener noreferrer" class="skill-tag skill-tag-link"
+                  title="Vercel">
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M12 1L24 22H0Z" />
+                  </svg>
+                  <span>Vercel</span>
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- CONTAINED DIAGONAL HATCH DIVIDER -->
+      <div class="stripe-divider" aria-hidden="true"></div>
+
+      <!-- CONTACT SECTION -->
+      <section id="contact" class="panel screen-line-top screen-line-bottom">
+        <header class="panel-header screen-line-bottom">
+          <h2 class="panel-title">
+            <a href="#contact">Contact</a>
+          </h2>
+        </header>
+
+        <div class="contact-cell">
+          <div class="contact-copy-col">
+            <h3 class="contact-heading">Let's build together</h3>
+            <p class="contact-desc">
+              Open to Oracle (OFSC, OIC, Siebel) consulting, enterprise integrations, and AI engineering collaborations.
+            </p>
+          </div>
+
+          <div class="contact-actions">
+            <a href="mailto:gudellysaikumar@gmail.com?subject=Work%20Enquiry%20-%20Oracle%20%26%20AI"
+              class="btn-primary">
+              <span>Work with me</span>
+            </a>
+            <button type="button" id="copy-email-btn" class="btn-secondary btn-copy-fixed"
+              data-email="gudellysaikumar@gmail.com" title="Copy email address">
+              <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"
+                aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round"
+                  d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z" />
+              </svg>
+              <span class="copy-email-label">Copy Email</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <!-- CHANHDAI.COM ARCHITECTURAL SPEC FOOTER + HOVER WORDMARK + BOTTOM DIMENSION -->
+  <footer class="site-footer">
+    <div class="container-rail footer-rail">
+      <div class="screen-line-top screen-line-bottom">
+        <div class="stripe-divider stripe-divider-lg" aria-hidden="true"></div>
+      </div>
+
+      <div class="footer-brand-bar screen-line-bottom">
+        <span class="footer-wordmark">saikumargudelly.is-a.dev</span>
+        <span class="footer-tagline">Oracle Integrations, Workflows &amp; AI Engineering</span>
+      </div>
+
+      <dl class="footer-spec-grid">
+        <div class="footer-cell">
+          <dt class="footer-dt">Crafted by</dt>
+          <dd class="footer-dd">@g_saikumar_</dd>
+        </div>
+        <div class="footer-cell">
+          <dt class="footer-dt">Source code</dt>
+          <dd class="footer-dd"><a href="https://gitlab.com/saikumargudelly/my-portfolio" target="_blank"
+              rel="noopener noreferrer" class="footer-link-underline">GitLab</a></dd>
+        </div>
+        <div class="footer-cell">
+          <dt class="footer-dt">Deployed on</dt>
+          <dd class="footer-dd">
+            <span class="footer-deploy-badge">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path
+                  d="M16.5088 16.8447c.1475-.5068.0908-.9707-.1553-1.3154-.2246-.3164-.6045-.499-1.0615-.5205l-8.6592-.1123a.1559.1559 0 0 1-.1333-.0713c-.0283-.042-.0351-.0986-.021-.1553.0278-.084.1123-.1484.2036-.1562l8.7359-.1123c1.0351-.0489 2.1601-.8868 2.5537-1.9136l.499-1.3013c.0215-.0561.0293-.1128.0147-.168-.5625-2.5463-2.835-4.4453-5.5499-4.4453-2.5039 0-4.6284 1.6177-5.3876 3.8614-.4927-.3658-1.1187-.5625-1.794-.499-1.2026.119-2.1665 1.083-2.2861 2.2856-.0283.31-.0069.6128.0635.894C1.5683 13.1714 0 14.8057 0 16.8076c0 .1773.0142.3555.0352.5322.021.1123.1123.1963.2255.1963h15.973c.1269 0 .2392-.084.2744-.2031l.0007-.4883z" />
+              </svg>
+              <span>Cloudflare</span>
+            </span>
+          </dd>
+        </div>
+        <div class="footer-cell">
+          <dt class="footer-dt">Typeface</dt>
+          <dd class="footer-dd"><a href="https://vercel.com/font" target="_blank" rel="noopener noreferrer"
+              class="footer-link-underline">Geist</a></dd>
+        </div>
+
+        <div class="footer-cell footer-col-span-2">
+          <dt class="footer-dt">Stack</dt>
+          <dd class="footer-dd">
+            <ul class="footer-list">
+              <li>html5 &middot; css3 (zero-build)</li>
+              <li>python &middot; javascript &middot; es2024</li>
+              <li>geist &amp; geist-mono</li>
+              <li>oracle-ofsc &middot; oic &middot; fastapi-a2a</li>
+            </ul>
+          </dd>
+        </div>
+        <div class="footer-cell">
+          <dt class="footer-dt">License</dt>
+          <dd class="footer-dd">MIT License</dd>
+        </div>
+        <div class="footer-cell">
+          <dt class="footer-dt">For agents</dt>
+          <dd class="footer-dd">
+            <ul class="footer-list">
+              <li><a href="llms.txt" class="footer-link-underline">llms.txt</a></li>
+            </ul>
+          </dd>
+        </div>
+
+        <div class="footer-cell footer-col-span-2">
+          <dt class="footer-dt">Inspired by</dt>
+          <dd class="footer-dd">
+            <ol class="footer-inspired-grid">
+              <li>chanhdai.com</li>
+              <li>Vercel</li>
+              <li>Tailwind CSS</li>
+              <li>Geist</li>
+              <li>Apple</li>
+              <li>Linear</li>
+            </ol>
+          </dd>
+        </div>
+        <div class="footer-cell">
+          <dt class="footer-dt">Links</dt>
+          <dd class="footer-dd">
+            <ul class="footer-list">
+              <li><a href="https://x.com/g_saikumar_" target="_blank" rel="noopener noreferrer"
+                  class="footer-link-underline">X</a></li>
+              <li><a href="https://github.com/ishvyn" target="_blank" rel="noopener noreferrer"
+                  class="footer-link-underline">GitHub</a></li>
+              <li><a href="https://gitlab.com/saikumargudelly" target="_blank" rel="noopener noreferrer"
+                  class="footer-link-underline">GitLab</a></li>
+              <li><a href="https://www.linkedin.com/in/saikumar-gudelly/" target="_blank" rel="noopener noreferrer"
+                  class="footer-link-underline">LinkedIn</a></li>
+            </ul>
+          </dd>
+        </div>
+        <div class="footer-cell">
+          <dt class="footer-dt">Approved by</dt>
+          <dd class="footer-dd footer-sig-wrap">
+            <button type="button" id="sig-replay-btn" class="sig-btn" title="Click to replay signature"
+              aria-label="Replay Saikumar Gudelly signature">
+              <svg class="sig-svg" viewBox="0 0 210 56" fill="none" stroke="currentColor" stroke-width="1.6"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path class="sig-path" pathLength="1"
+                  d="M22 14C15 14 7 18 8 23C9 29 27 29 25 36C23 44 10 47 5 43C2 40 8 34 15 31C23 28 31 32 34 29C37 26 39 23 36 29C34 34 37 36 42 32C46 28 49 24 49 24C48 29 48 35 51 35C54 35 58 29 61 15C63 8 64 5 64 5C61 17 58 31 58 36C60 31 66 24 72 21C67 26 62 29 61 29C65 30 69 34 73 36C77 37 82 32 85 27C83 31 83 35 86 36C90 36 94 31 97 26C95 31 96 36 100 35C105 34 109 27 112 26C114 26 113 33 113 35C116 31 120 26 124 26C127 26 126 34 127 35C130 35 135 28 139 27C142 26 144 33 147 34C151 35 157 30 163 29C174 27 190 27 204 26" />
+                <circle cx="49" cy="18" r="1.2" fill="currentColor" stroke="none" />
+              </svg>
+            </button>
+            <span class="footer-sig-name">SAIKUMAR GUDELLY</span>
+          </dd>
+        </div>
+      </dl>
+    </div>
+
+    <!-- GIANT HOVER-REACTIVE DISPLAY LOGOTYPE ("Saikumar") -->
+    <div id="footer-logotype-band" class="footer-logotype-band screen-line-top screen-line-bottom">
+      <div class="footer-logotype-clip">
+        <svg class="footer-logotype-svg" viewBox="0 0 1378 258" fill="none" xmlns="http://www.w3.org/2000/svg"
+          aria-hidden="true">
+          <defs>
+            <pattern id="logotype-hatch" x="1" y="1" width="8" height="8" patternUnits="userSpaceOnUse">
+              <path d="M-1 1l2-2M0 8l8-8M7 9l2-2" stroke="var(--hero-pattern)" stroke-width="1" />
+            </pattern>
+            <radialGradient id="logotype-spotlight" cx="980" cy="129" r="340" gradientUnits="userSpaceOnUse">
+              <stop offset="0" class="logotype-stop-core" />
+              <stop offset="0.55" class="logotype-stop-mid" />
+              <stop offset="1" class="logotype-stop-edge" />
+            </radialGradient>
+            <g id="saikumar-glyphs">
+              <path fill-rule="evenodd" clip-rule="evenodd"
+                d="M33 1H161V33H33ZM385 1H417V33H385ZM449 1H481V33H449ZM1 33H33V65H1ZM449 33H481V65H449ZM1 65H33V97H1ZM225 65H321V97H225ZM385 65H417V97H385ZM449 65H481V97H449ZM545 65H577V97H545ZM609 65H641V97H609ZM737 65H769V97H737ZM801 65H897V97H801ZM929 65H993V97H929ZM1089 65H1185V97H1089ZM1249 65H1281V97H1249ZM1313 65H1377V97H1313ZM33 97H129V129H33ZM321 97H353V129H321ZM385 97H417V129H385ZM449 97H481V129H449ZM513 97H545V129H513ZM609 97H641V129H609ZM737 97H769V129H737ZM801 97H833V129H801ZM897 97H929V129H897ZM993 97H1025V129H993ZM1185 97H1217V129H1185ZM1249 97H1313V129H1249ZM129 129H161V161H129ZM225 129H353V161H225ZM385 129H417V161H385ZM449 129H513V161H449ZM609 129H641V161H609ZM737 129H769V161H737ZM801 129H833V161H801ZM897 129H929V161H897ZM993 129H1025V161H993ZM1089 129H1217V161H1089ZM1249 129H1281V161H1249ZM129 161H161V193H129ZM193 161H225V193H193ZM321 161H353V193H321ZM385 161H417V193H385ZM449 161H481V193H449ZM513 161H545V193H513ZM609 161H641V193H609ZM737 161H769V193H737ZM801 161H833V193H801ZM897 161H929V193H897ZM993 161H1025V193H993ZM1057 161H1089V193H1057ZM1185 161H1217V193H1185ZM1249 161H1281V193H1249ZM129 193H161V225H129ZM193 193H225V225H193ZM321 193H353V225H321ZM385 193H417V225H385ZM449 193H481V225H449ZM545 193H577V225H545ZM609 193H641V225H609ZM737 193H769V225H737ZM801 193H833V225H801ZM897 193H929V225H897ZM993 193H1025V225H993ZM1057 193H1089V225H1057ZM1185 193H1217V225H1185ZM1249 193H1281V225H1249ZM1 225H129V257H1ZM225 225H353V257H225ZM385 225H417V257H385ZM449 225H481V257H449ZM545 225H577V257H545ZM641 225H769V257H641ZM801 225H833V257H801ZM897 225H929V257H897ZM993 225H1025V257H993ZM1089 225H1217V257H1089ZM1249 225H1281V257H1249Z" />
+            </g>
+            <path id="saikumar-outline"
+              d="M1 33H33M1 33V65M33 33V65M1 97H33M1 65V97M33 65V97M1 225H33M1 257H33M1 225V257M33 1H65M33 33H65M33 1V33M33 97H65M33 129H65M33 97V129M33 225H65M33 257H65M65 1H97M65 33H97M65 97H97M65 129H97M65 225H97M65 257H97M97 1H129M97 33H129M97 97H129M97 129H129M129 97V129M97 225H129M97 257H129M129 225V257M129 1H161M129 33H161M161 1V33M129 129H161M129 129V161M161 129V161M129 161V193M161 161V193M129 225H161M129 193V225M161 193V225M193 161H225M193 161V193M225 161V193M193 225H225M193 193V225M225 193V225M225 65H257M225 97H257M225 65V97M225 129H257M225 161H257M225 129V161M225 225H257M225 257H257M225 225V257M257 65H289M257 97H289M257 129H289M257 161H289M257 225H289M257 257H289M289 65H321M289 97H321M321 65V97M289 129H321M289 161H321M289 225H321M289 257H321M321 97H353M321 97V129M353 97V129M353 129V161M321 161V193M353 161V193M321 193V225M353 193V225M321 257H353M353 225V257M385 1H417M385 33H417M385 1V33M417 1V33M385 65H417M385 65V97M417 65V97M385 97V129M417 97V129M385 129V161M417 129V161M385 161V193M417 161V193M385 193V225M417 193V225M385 257H417M385 225V257M417 225V257M449 1H481M449 1V33M481 1V33M449 33V65M481 33V65M449 65V97M481 65V97M449 97V129M481 97V129M449 129V161M449 161V193M481 161V193M449 193V225M481 193V225M449 257H481M449 225V257M481 225V257M481 129H513M481 161H513M513 129V161M513 97H545M513 129H545M513 97V129M545 97V129M513 161H545M513 193H545M513 161V193M545 161V193M545 65H577M545 97H577M545 65V97M577 65V97M545 193H577M545 193V225M577 193V225M545 257H577M545 225V257M577 225V257M609 65H641M609 65V97M641 65V97M609 97V129M641 97V129M609 129V161M641 129V161M609 161V193M641 161V193M609 225H641M609 193V225M641 193V225M641 225H673M641 257H673M641 225V257M673 225H705M673 257H705M705 225H737M705 257H737M737 65H769M737 65V97M769 65V97M737 97V129M769 97V129M737 129V161M769 129V161M737 161V193M769 161V193M737 193V225M769 193V225M737 257H769M769 225V257M801 65H833M801 65V97M801 97V129M833 97V129M801 129V161M833 129V161M801 161V193M833 161V193M801 193V225M833 193V225M801 257H833M801 225V257M833 225V257M833 65H865M833 97H865M865 65H897M865 97H897M897 65V97M897 97H929M897 97V129M929 97V129M897 129V161M929 129V161M897 161V193M929 161V193M897 193V225M929 193V225M897 257H929M897 225V257M929 225V257M929 65H961M929 97H961M929 65V97M961 65H993M961 97H993M993 65V97M993 97H1025M993 97V129M1025 97V129M993 129V161M1025 129V161M993 161V193M1025 161V193M993 193V225M1025 193V225M993 257H1025M993 225V257M1025 225V257M1057 161H1089M1057 161V193M1089 161V193M1057 225H1089M1057 193V225M1089 193V225M1089 65H1121M1089 97H1121M1089 65V97M1089 129H1121M1089 161H1121M1089 129V161M1089 225H1121M1089 257H1121M1089 225V257M1121 65H1153M1121 97H1153M1121 129H1153M1121 161H1153M1121 225H1153M1121 257H1153M1153 65H1185M1153 97H1185M1185 65V97M1153 129H1185M1153 161H1185M1153 225H1185M1153 257H1185M1185 97H1217M1185 97V129M1217 97V129M1217 129V161M1185 161V193M1217 161V193M1185 193V225M1217 193V225M1185 257H1217M1217 225V257M1249 65H1281M1249 65V97M1281 65V97M1249 97V129M1249 129V161M1281 129V161M1249 161V193M1281 161V193M1249 193V225M1281 193V225M1249 257H1281M1249 225V257M1281 225V257M1281 97H1313M1281 129H1313M1313 97V129M1313 65H1345M1313 97H1345M1313 65V97M1345 65H1377M1345 97H1377M1377 65V97"
+              stroke-width="2" />
+          </defs>
+          <use href="#saikumar-glyphs" fill="url(#logotype-hatch)" />
+          <use href="#saikumar-outline" stroke="var(--bg)" />
+          <use href="#saikumar-glyphs" fill="url(#logotype-spotlight)" class="footer-logotype-glow" />
+          <use href="#saikumar-outline" stroke="var(--border)" />
+        </svg>
+      </div>
+    </div>
+
+    <!-- BOTTOM 1378 DIMENSION RULER + CORNER BACK-TO-TOP BUTTON -->
+    <div class="footer-bottom-bar">
+      <div class="bottom-dimension" aria-hidden="true">
+        <span class="dimension-ext dimension-ext-l"></span>
+        <span class="dimension-ext dimension-ext-r"></span>
+        <div class="dimension-line-row">
+          <svg width="9" height="7" viewBox="0 0 9 7" fill="none" stroke="currentColor" stroke-width="1"
+            stroke-linejoin="round">
+            <path d="M.5 3.5 8.5.5v6Z" />
+          </svg>
+          <span class="dimension-bar"></span>
+          <span class="dimension-value">1378</span>
+          <span class="dimension-bar"></span>
+          <svg width="9" height="7" viewBox="0 0 9 7" fill="none" stroke="currentColor" stroke-width="1"
+            stroke-linejoin="round" style="transform:scaleX(-1)">
+            <path d="M.5 3.5 8.5.5v6Z" />
+          </svg>
         </div>
       </div>
-    </section>
+      <div class="footer-corner-row">
+        <span class="footer-copy">© 2026 Saikumar Gudelly</span>
+        <a href="#top" class="scroll-top-sq" aria-label="Back to top" title="Back to top">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="m18 15-6-6-6 6" />
+          </svg>
+        </a>
+      </div>
+    </div>
+  </footer>
 
-    <!-- MINIMAL FOOTER -->
-    <footer class="site-footer">
-      <span>© 2026 Saikumar Gudelly · Hyderabad, India</span>
-      <a href="#home" class="footer-top-link" title="Back to top">
-        <span>Back to top</span>
-        <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 15l7-7 7 7"/></svg>
-      </a>
-    </footer>
-
-  </main>
+  <!-- ⌘K COMMAND PALETTE MODAL -->
+  <div id="cmdk-overlay" class="cmdk-overlay" hidden aria-hidden="true">
+    <div id="cmdk-dialog" class="cmdk-dialog" role="dialog" aria-modal="true" aria-labelledby="cmdk-input-label">
+      <div class="cmdk-search-row">
+        <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"
+          aria-hidden="true">
+          <circle cx="11" cy="11" r="8" />
+          <path stroke-linecap="round" d="M21 21l-4.35-4.35" />
+        </svg>
+        <label id="cmdk-input-label" for="cmdk-input" class="sr-only">Search sections and actions</label>
+        <input type="text" id="cmdk-input" class="cmdk-input" placeholder="Type a command or jump to section..."
+          autocomplete="off" spellcheck="false" />
+        <kbd class="cmdk-esc">ESC</kbd>
+      </div>
+      <div id="cmdk-list" class="cmdk-list" role="listbox" aria-label="Command palette options"></div>
+    </div>
+  </div>
 
   <script src="script.js"></script>
 </body>
+
 </html>
