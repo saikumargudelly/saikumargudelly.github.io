@@ -114,11 +114,39 @@ function initProjectsSeeMore() {
   });
 }
 
+// ── ONE-CLICK EMAIL COPY WITH MAILTO FALLBACK ──
+function initEmailCopy() {
+  const copyBtn = document.getElementById('copy-email-btn');
+  const copyText = document.getElementById('copy-email-text');
+  if (!copyBtn || !copyText) return;
+
+  const email = copyBtn.getAttribute('data-email') || 'gudellysaikumar@gmail.com';
+  let resetTimer = null;
+
+  copyBtn.addEventListener('click', async () => {
+    if (!navigator.clipboard || typeof navigator.clipboard.writeText !== 'function') {
+      window.location.href = `mailto:${email}`;
+      return;
+    }
+
+    try {
+      await navigator.clipboard.writeText(email);
+      copyText.textContent = 'Copied!';
+      if (resetTimer) clearTimeout(resetTimer);
+      resetTimer = setTimeout(() => {
+        copyText.textContent = email;
+      }, 2000);
+    } catch {
+      window.location.href = `mailto:${email}`;
+    }
+  });
+}
+
 // ── INITIALIZE ON DOM READY ──
 document.addEventListener('DOMContentLoaded', () => {
   initTheme();
   initScrollSpy();
   initExperienceCollapsible();
   initProjectsSeeMore();
+  initEmailCopy();
 });
-
