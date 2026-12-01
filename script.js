@@ -239,7 +239,7 @@ function initCommandPalette() {
   const commands = [
     { group: 'Sections', label: 'Experience', meta: 'Jump to #experience', run: () => scrollToTarget('#experience') },
     { group: 'Sections', label: 'Projects', meta: 'Jump to #projects', run: () => scrollToTarget('#projects') },
-    { group: 'Sections', label: 'Stack / Workflow & AI', meta: 'Jump to #skills', run: () => scrollToTarget('#skills') },
+    { group: 'Sections', label: 'Tech Stack', meta: 'Jump to #skills', run: () => scrollToTarget('#skills') },
     { group: 'Sections', label: 'Contact', meta: 'Jump to #contact', run: () => scrollToTarget('#contact') },
     { group: 'Sections', label: 'Back to Top', meta: 'Jump to #top', run: () => scrollToTarget('#top') },
     {
@@ -254,12 +254,6 @@ function initCommandPalette() {
       label: 'Open LinkedIn',
       meta: 'External ↗',
       run: () => window.open(LINKEDIN_URL, '_blank', 'noopener,noreferrer')
-    },
-    {
-      group: 'Actions',
-      label: 'Open GitHub',
-      meta: '@saikumargudelly ↗',
-      run: () => window.open(GITHUB_URL, '_blank', 'noopener,noreferrer')
     },
     {
       group: 'Actions',
