@@ -257,6 +257,12 @@ function initCommandPalette() {
     },
     {
       group: 'Actions',
+      label: 'Open GitHub',
+      meta: '@saikumargudelly ↗',
+      run: () => window.open(GITHUB_URL, '_blank', 'noopener,noreferrer')
+    },
+    {
+      group: 'Actions',
       label: 'Open GitLab',
       meta: '@saikumargudelly ↗',
       run: () => window.open(GITLAB_URL, '_blank', 'noopener,noreferrer')
