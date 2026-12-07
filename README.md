@@ -2,7 +2,7 @@
 
 **Oracle Field Service Cloud & Siebel Techno-Functional Consultant**
 
-🌐 **Live Site**: [saikumargudelly.github.io](https://saikumargudelly.github.io/)
+🌐 **Live Site**: [saikumargudelly.is-a.dev](https://saikumargudelly.is-a.dev/)
 
 ---
 
@@ -22,18 +22,18 @@ Techno-Functional Consultant with **4+ years** of experience across Oracle Siebe
 
 ## 🚀 Deploying to GitHub Pages
 
-1. Create a repository named `saikumargudelly.github.io` on GitHub
+1. Create a repository named `saikumargudelly.is-a.dev` on GitHub
 2. Push this code:
    ```bash
    git init
    git add .
    git commit -m "Initial portfolio site"
    git branch -M main
-   git remote add origin https://github.com/saikumargudelly/saikumargudelly.github.io.git
+   git remote add origin https://github.com/saikumargudelly/saikumargudelly.is-a.dev.git
    git push -u origin main
    ```
 3. Go to **Repository Settings → Pages → Source → Deploy from a branch → main / (root)**
-4. Your site will be live at: `https://saikumargudelly.github.io/`
+4. Your site will be live at: `https://saikumargudelly.is-a.dev/`
 
 ## ✨ Features
 
