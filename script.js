@@ -466,6 +466,145 @@ function initSignatureReplay() {
   observer.observe(btn);
 }
 
+// ── GITHUB CONTRIBUTIONS GRAPH ──
+async function initGitHubContributions() {
+  const root = document.getElementById('gh-contrib-root');
+  if (!root) return;
+
+  const PROFILE_URL = 'https://github.com/saikumargudelly';
+  const API_URL = 'https://github-contributions-api.jogruber.de/v4/saikumargudelly?y=last';
+  const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+
+  const renderFallback = () => {
+    root.innerHTML = `
+      <div class="gh-contrib-fallback">
+        <span>Unable to load GitHub contributions right now.</span>
+        <a href="${PROFILE_URL}" target="_blank" rel="noopener noreferrer" class="gh-contrib-link">View @saikumargudelly on GitHub ↗</a>
+      </div>
+    `;
+  };
+
+  try {
+    const res = await fetch(API_URL);
+    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    const data = await res.json();
+    const contributions = Array.isArray(data.contributions) ? data.contributions : [];
+    if (contributions.length === 0) {
+      renderFallback();
+      return;
+    }
+
+    const total = data.total && typeof data.total.lastYear === 'number'
+      ? data.total.lastYear
+      : contributions.reduce((sum, item) => sum + (item.count || 0), 0);
+
+    const firstDayOffset = new Date(`${contributions[0].date}T00:00:00`).getDay();
+    const totalCells = firstDayOffset + contributions.length;
+    const totalWeeks = Math.ceil(totalCells / 7);
+
+    const monthLabels = new Array(totalWeeks).fill('');
+    let lastMonth = -1;
+    let lastLabelCol = -3;
+
+    contributions.forEach((item, idx) => {
+      const col = Math.floor((firstDayOffset + idx) / 7);
+      const month = new Date(`${item.date}T00:00:00`).getMonth();
+      if (month !== lastMonth) {
+        if (col - lastLabelCol >= 3) {
+          monthLabels[col] = MONTHS[month];
+          lastLabelCol = col;
+        }
+        lastMonth = month;
+      }
+    });
+
+    const monthsHtml = monthLabels
+      .map(label => `<span class="gh-contrib-month">${label}</span>`)
+      .join('');
+
+    const leadingHtml = Array.from({ length: firstDayOffset }, () =>
+      '<span class="gh-cell-empty" aria-hidden="true"></span>'
+    ).join('');
+
+    const formatDate = (isoDate) => {
+      const d = new Date(`${isoDate}T00:00:00`);
+      const day = String(d.getDate()).padStart(2, '0');
+      const month = MONTHS[d.getMonth()];
+      const year = d.getFullYear();
+      return `${day} ${month} ${year}`;
+    };
+
+    const cellsHtml = contributions.map((item) => {
+      const count = item.count || 0;
+      const level = Math.min(4, Math.max(0, Number(item.level) || 0));
+      const label = `${count} ${count === 1 ? 'contribution' : 'contributions'} on ${formatDate(item.date)}`;
+      return `<button type="button" class="gh-cell" data-level="${level}" data-tooltip="${label}" aria-label="${label}"></button>`;
+    }).join('');
+
+    root.innerHTML = `
+      <div class="gh-contrib-scroll">
+        <div class="gh-contrib-inner">
+          <div class="gh-contrib-months" aria-hidden="true">${monthsHtml}</div>
+          <div class="gh-contrib-grid" role="grid" aria-label="GitHub contribution calendar">${leadingHtml}${cellsHtml}</div>
+        </div>
+      </div>
+      <div class="gh-contrib-footer">
+        <span>${total.toLocaleString('en-US')} contributions in the last year on <a href="${PROFILE_URL}" target="_blank" rel="noopener noreferrer" class="gh-contrib-link">GitHub</a>.</span>
+        <div class="gh-contrib-legend" aria-hidden="true">
+          <span>Less</span>
+          <span class="gh-cell" data-level="0"></span>
+          <span class="gh-cell" data-level="1"></span>
+          <span class="gh-cell" data-level="2"></span>
+          <span class="gh-cell" data-level="3"></span>
+          <span class="gh-cell" data-level="4"></span>
+          <span>More</span>
+        </div>
+      </div>
+    `;
+
+    let tooltip = document.getElementById('gh-contrib-tooltip');
+    if (!tooltip) {
+      tooltip = document.createElement('div');
+      tooltip.id = 'gh-contrib-tooltip';
+      tooltip.className = 'gh-contrib-tooltip';
+      tooltip.setAttribute('role', 'tooltip');
+      document.body.appendChild(tooltip);
+    }
+
+    const showTooltip = (target) => {
+      const text = target.getAttribute('data-tooltip');
+      if (!text) return;
+      const rect = target.getBoundingClientRect();
+      tooltip.textContent = text;
+      tooltip.style.left = `${rect.left + rect.width / 2}px`;
+      tooltip.style.top = `${rect.top - 8}px`;
+      tooltip.classList.add('visible');
+    };
+
+    const hideTooltip = () => {
+      tooltip.classList.remove('visible');
+    };
+
+    const grid = root.querySelector('.gh-contrib-grid');
+    if (grid) {
+      grid.addEventListener('mouseover', (e) => {
+        const cell = e.target.closest('.gh-cell');
+        if (cell) showTooltip(cell);
+      });
+      grid.addEventListener('mouseout', (e) => {
+        if (e.target.closest('.gh-cell')) hideTooltip();
+      });
+      grid.addEventListener('focusin', (e) => {
+        const cell = e.target.closest('.gh-cell');
+        if (cell) showTooltip(cell);
+      });
+      grid.addEventListener('focusout', hideTooltip);
+    }
+  } catch {
+    renderFallback();
+  }
+}
+
 // ── INITIALIZE ON DOM READY ──
 document.addEventListener('DOMContentLoaded', () => {
   initTheme();
@@ -479,4 +618,5 @@ document.addEventListener('DOMContentLoaded', () => {
   initProjectsSeeMore();
   initEmailCopy();
   initCommandPalette();
+  initGitHubContributions();
 });

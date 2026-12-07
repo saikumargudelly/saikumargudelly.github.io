@@ -23,6 +23,11 @@
   --sg-glow-core: #18181B;
   --sg-glow-edge: #52525B;
   --dimension-color: rgba(9, 9, 11, 0.35);
+  --gh-level-0: #F4F4F5;
+  --gh-level-1: #D4D4D8;
+  --gh-level-2: #A1A1AA;
+  --gh-level-3: #52525B;
+  --gh-level-4: #18181B;
 
   --font-sans: 'Geist', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
   --font-mono: 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
@@ -49,6 +54,11 @@
   --sg-glow-core: #FFFFFF;
   --sg-glow-edge: #52525B;
   --dimension-color: rgba(255, 255, 255, 0.30);
+  --gh-level-0: #18181B;
+  --gh-level-1: #27272A;
+  --gh-level-2: #52525B;
+  --gh-level-3: #A1A1AA;
+  --gh-level-4: #FAFAFA;
 }
 
 /* ── RESET & BASE ── */
@@ -1804,6 +1814,170 @@ input:focus-visible,
   font-family: var(--font-mono);
   font-size: 0.72rem;
   color: var(--text-muted);
+}
+
+/* ── GITHUB CONTRIBUTIONS GRAPH ── */
+.gh-contrib-wrap {
+  position: relative;
+  padding: 18px 20px;
+}
+
+.gh-contrib-scroll {
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding-bottom: 4px;
+  scrollbar-width: thin;
+  scrollbar-color: var(--border) transparent;
+}
+
+.gh-contrib-inner {
+  width: max-content;
+  min-width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.gh-contrib-months {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: 11px;
+  gap: 3px;
+  height: 16px;
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  line-height: 16px;
+  color: var(--text-muted);
+}
+
+.gh-contrib-month {
+  white-space: nowrap;
+  overflow: visible;
+}
+
+.gh-contrib-grid {
+  display: grid;
+  grid-template-rows: repeat(7, 11px);
+  grid-auto-flow: column;
+  grid-auto-columns: 11px;
+  gap: 3px;
+}
+
+.gh-cell {
+  width: 11px;
+  height: 11px;
+  border-radius: 2px;
+  background: var(--gh-level-0);
+  border: 1px solid var(--border);
+  padding: 0;
+  cursor: default;
+  transition: border-color 120ms var(--ease);
+}
+
+.gh-cell-empty {
+  width: 11px;
+  height: 11px;
+  pointer-events: none;
+}
+
+.gh-cell[data-level="0"] { background: var(--gh-level-0); }
+.gh-cell[data-level="1"] { background: var(--gh-level-1); }
+.gh-cell[data-level="2"] { background: var(--gh-level-2); }
+.gh-cell[data-level="3"] { background: var(--gh-level-3); }
+.gh-cell[data-level="4"] { background: var(--gh-level-4); }
+
+.gh-cell:hover,
+.gh-cell:focus-visible {
+  border-color: var(--text);
+  outline: none;
+}
+
+.gh-contrib-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px 16px;
+  margin-top: 12px;
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  color: var(--text-muted);
+}
+
+.gh-contrib-link {
+  color: var(--text);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-color: var(--border-strong);
+  transition: text-decoration-color 150ms var(--ease);
+}
+
+.gh-contrib-link:hover {
+  text-decoration-color: var(--text);
+}
+
+.gh-contrib-legend {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 0.7rem;
+}
+
+.gh-contrib-legend .gh-cell {
+  pointer-events: none;
+}
+
+.gh-contrib-tooltip {
+  position: fixed;
+  z-index: 60;
+  pointer-events: none;
+  padding: 5px 8px;
+  border-radius: 4px;
+  background: var(--text);
+  color: var(--bg);
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  line-height: 1.2;
+  white-space: nowrap;
+  transform: translate(-50%, -100%);
+  opacity: 0;
+  transition: opacity 100ms var(--ease);
+}
+
+.gh-contrib-tooltip.visible {
+  opacity: 1;
+}
+
+.gh-contrib-fallback {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  color: var(--text-muted);
+}
+
+.gh-contrib-skeleton {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.gh-contrib-skeleton-grid {
+  height: 112px;
+  border-radius: 4px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+}
+
+.gh-contrib-skeleton-bar {
+  height: 16px;
+  width: 240px;
+  max-width: 100%;
+  border-radius: 4px;
+  background: var(--surface);
 }
 
 .cmdk-empty {
