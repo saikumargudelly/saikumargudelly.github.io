@@ -1547,7 +1547,7 @@ input:focus-visible,
 
 .sig-btn {
   display: block;
-  width: 140px;
+  width: 175px;
   max-width: 100%;
   background: none;
   border: none;
@@ -1575,15 +1575,22 @@ input:focus-visible,
 }
 
 .sig-btn.animating .sig-path {
-  animation: drawSignature 1.15s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+  stroke-dashoffset: 1;
+  opacity: 0;
+  animation: drawSignature var(--d, 0.2s) linear var(--t, 0s) forwards;
 }
 
 @keyframes drawSignature {
-  from {
+  0% {
     stroke-dashoffset: 1;
+    opacity: 0;
   }
-  to {
+  2% {
+    opacity: 1;
+  }
+  100% {
     stroke-dashoffset: 0;
+    opacity: 1;
   }
 }
 

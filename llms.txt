@@ -25,13 +25,14 @@
 ## Projects
 
 - **OFSC Plugin Boilerplate** (Enterprise): Production boilerplate for Oracle Field Service HTML5 Plugins featuring parallel OAuth token caching for ERP/CX/OIC, Oracle Redwood design, and barcode scanner integration. Source: https://github.com/saikumargudelly/oracle-field-service-plugin-template
-- **OFSC REST API Toolkit** (Oracle Cloud): Production-grade Postman collection spanning 253 endpoints with 100% coverage of Oracle Field Service Cloud API and automated OAuth token caching. Source: https://github.com/saikumargudelly/ofsc-api-postman-collection
+- **OFSC REST API Toolkit** (Oracle Cloud): Standalone local REST workbench (serve.py) for 260+ OFSC endpoints with inline OAuth2 token generation and scratchpad endpoints — no Postman or external API clients required. Source: https://github.com/saikumargudelly/ofsc-api-collection
 - **Repodar** (Product): GitHub repository intelligence web app that tracks commit velocity, contributor activity, and maintenance health using Next.js, FastAPI, and PostgreSQL. Live Demo: https://repodar.vercel.app/landing
 - **fastapi-a2a** (AI Protocol): Lightweight Python library for exposing FastAPI services as Agent-to-Agent (A2A) protocol endpoints using a single decorator. Source: https://github.com/saikumargudelly/fastapi-a2a
-- **Oracle Fusion Cloud API Suite** (Cloud ERP): Comprehensive Postman API collection for Oracle Fusion Cloud Applications Common Features (Release 26C) spanning Cloud ERP, SCM, and HCM integrations. Source: https://github.com/saikumargudelly/oracle-fusion-rest-api-collection
+- **Oracle Fusion Cloud API Suite** (Cloud ERP): Standalone local API workbench (serve.py) for 485+ Oracle Fusion Common Features (26D) endpoints with pod auto-resolution and request history — no Postman or external API tools required. Source: https://github.com/saikumargudelly/oracle-fusion-rest-api-collection
 - **spotifast** (Open Source · Contributor, Author: crmne): Ultra-lightweight native Spotify desktop client written in Rust (egui & librespot). Source: https://github.com/crmne/spotifast
 - **streamsurf_tv** (Android TV): Fast, private, remote-first web browser engineered from the ground up for Android TV & Google TV with built-in ad blocker and NextDNS integration. Source: https://github.com/saikumargudelly/streamsurf_tv
 - **chanakya-ai** (Fintech AI): Personal finance assistant built with Python, TypeScript, and OpenAI APIs for automated expense categorization, budgeting workflows, and spending summaries.
+- **CtrlAltChill** (Multiplayer · 2026): Real-time multiplayer party game room supporting 2–5 players across 9 classic board and card games (Ludo, UNO, Snakes & Ladders, Connect 4, Dots & Boxes, Bingo, SOS, Donkey, and Raja Mantri Chor Sipahi). Live: https://ctrlaltchill.vercel.app Source: https://github.com/saikumargudelly/ctrlaltchill
 
 ## Tech Stack
 
